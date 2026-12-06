@@ -2,147 +2,147 @@
 <rss version="2.0"><channel>
   <title>awesome-ai-api — daily leaderboard</title>
   <link>https://1261398983.github.io/awesome-ai-api/</link>
-  <description>Daily-refreshed leaderboard of AI API gateways. Updated: 2026-12-05 18:02 SGT.</description>
+  <description>Daily-refreshed leaderboard of AI API gateways. Updated: 2026-12-06 17:45 SGT.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:02:19 +0800</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 17:45:54 +0800</lastBuildDate>
   <item>
     <title>#1 Featherless — score 9.9</title>
     <link>https://featherless.ai</link>
-    <guid isPermaLink="false">awesome-ai-api:featherless-ai:2026-12-05</guid>
-    <description>Region: global · API: verified · Engine: one-api · Latency: 116ms · Models: gpt, openai, deepseek, qwen, mistral</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:featherless-ai:2026-12-06</guid>
+    <description>Region: global · API: verified · Engine: one-api · Latency: 139ms · Models: gpt, openai, deepseek, qwen, mistral</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
-    <title>#2 Avian — score 9.9</title>
-    <link>https://avian.io</link>
-    <guid isPermaLink="false">awesome-ai-api:avian-io:2026-12-05</guid>
-    <description>Region: global · API: verified · Engine: unknown · Latency: 184ms · Models: claude, gpt, anthropic, openai, deepseek</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
-  </item>
-  <item>
-    <title>#3 AIHubMix — score 9.9</title>
+    <title>#2 AIHubMix — score 9.9</title>
     <link>https://aihubmix.com</link>
-    <guid isPermaLink="false">awesome-ai-api:aihubmix-com:2026-12-05</guid>
-    <description>Region: global · API: verified · Engine: one-api · Latency: 359ms · Models: claude, gpt, gemini, chatgpt, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:aihubmix-com:2026-12-06</guid>
+    <description>Region: global · API: verified · Engine: one-api · Latency: 368ms · Models: claude, gpt, gemini, chatgpt, openai</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
+  </item>
+  <item>
+    <title>#3 Avian — score 9.9</title>
+    <link>https://avian.io</link>
+    <guid isPermaLink="false">awesome-ai-api:avian-io:2026-12-06</guid>
+    <description>Region: global · API: verified · Engine: unknown · Latency: 488ms · Models: claude, gpt, anthropic, openai, deepseek</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
     <title>#4 BUZZ — score 9.7</title>
     <link>https://buzzai.cc</link>
-    <guid isPermaLink="false">awesome-ai-api:buzzai-cc:2026-12-05</guid>
-    <description>Region: global · API: verified · Engine: one-api · Latency: 75ms · Models: claude, gpt, gemini, chatgpt, anthropic</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:buzzai-cc:2026-12-06</guid>
+    <description>Region: global · API: verified · Engine: one-api · Latency: 82ms · Models: claude, gpt, gemini, chatgpt, anthropic</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
-    <title>#5 OpenRouter — score 9.7</title>
-    <link>https://openrouter.ai</link>
-    <guid isPermaLink="false">awesome-ai-api:openrouter-ai:2026-12-05</guid>
-    <description>Region: global · API: verified · Engine: one-api · Latency: 250ms · Models: claude, gpt, gemini, anthropic, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
-  </item>
-  <item>
-    <title>#6 云雾 API (YunWu) — score 9.7</title>
+    <title>#5 云雾 API (YunWu) — score 9.7</title>
     <link>https://yunwu.ai</link>
-    <guid isPermaLink="false">awesome-ai-api:yunwu-ai:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 398ms · Models: claude, gpt, gemini, openai, deepseek</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:yunwu-ai:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 96ms · Models: claude, gpt, gemini, openai, deepseek</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
-    <title>#7 开物导航 · ifopen — score 9.7</title>
-    <link>https://ifopen.ai</link>
-    <guid isPermaLink="false">awesome-ai-api:ifopen-ai:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 422ms · Models: claude, gpt, chatgpt, openai, llama</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <title>#6 OpenRouter — score 9.7</title>
+    <link>https://openrouter.ai</link>
+    <guid isPermaLink="false">awesome-ai-api:openrouter-ai:2026-12-06</guid>
+    <description>Region: global · API: verified · Engine: one-api · Latency: 136ms · Models: claude, gpt, gemini, anthropic, openai</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
-    <title>#8 Yunwu API (YUNWU.AI) · AI compute solutions for enterprises — score 9.7</title>
+    <title>#7 Yunwu API (YUNWU.AI) · AI compute solutions for enterprises — score 9.7</title>
     <link>https://api.wlai.vip</link>
-    <guid isPermaLink="false">awesome-ai-api:api-wlai-vip:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 502ms · Models: claude, gpt, gemini, openai, deepseek</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:api-wlai-vip:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 200ms · Models: claude, gpt, gemini, openai, deepseek</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
+  </item>
+  <item>
+    <title>#8 开物导航 · ifopen — score 9.7</title>
+    <link>https://ifopen.ai</link>
+    <guid isPermaLink="false">awesome-ai-api:ifopen-ai:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 322ms · Models: claude, gpt, chatgpt, openai, llama</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
     <title>#9 AnyRouter · Universal AI Model Router — score 9.7</title>
     <link>https://anyrouter.dev</link>
-    <guid isPermaLink="false">awesome-ai-api:anyrouter-dev:2026-12-05</guid>
-    <description>Region: global · API: verified · Engine: one-api · Latency: 583ms · Models: gpt, anthropic, openai, deepseek, qwen</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:anyrouter-dev:2026-12-06</guid>
+    <description>Region: global · API: verified · Engine: one-api · Latency: 619ms · Models: gpt, anthropic, openai, deepseek, qwen</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
     <title>#10 PackyAPI (PackyCode) — score 9.6</title>
     <link>https://www.packyapi.com</link>
-    <guid isPermaLink="false">awesome-ai-api:packyapi-com:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 129ms · Models: claude, gpt, gemini, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:packyapi-com:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 131ms · Models: claude, gpt, gemini, openai</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
     <title>#11 呆呆兽中转站｜Claude、Codex、GLM、Kimi 折扣 API — score 9.6</title>
     <link>https://www.ddshub.cc</link>
-    <guid isPermaLink="false">awesome-ai-api:ddshub-cc:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 1415ms · Models: claude, gpt, anthropic, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:ddshub-cc:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 648ms · Models: claude, gpt, anthropic, openai</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
-    <title>#12 ePhone AI — score 9.5</title>
-    <link>https://api.ephone.ai</link>
-    <guid isPermaLink="false">awesome-ai-api:api-ephone-ai:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 227ms · Models: claude, gpt, gemini, openai, deepseek</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <title>#12 Aiberm — score 9.5</title>
+    <link>https://aiberm.com</link>
+    <guid isPermaLink="false">awesome-ai-api:aiberm-com:2026-12-06</guid>
+    <description>Region: global · API: verified · Engine: one-api · Latency: 122ms · Models: claude, gpt, gemini, anthropic, openai</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
-    <title>#13 Yuegle API — score 9.5</title>
-    <link>https://api.yuegle.com</link>
-    <guid isPermaLink="false">awesome-ai-api:api-yuegle-com:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 231ms · Models: claude, gpt, gemini, chatgpt, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <title>#13 api.v36.cm — score 9.5</title>
+    <link>https://api.v36.cm</link>
+    <guid isPermaLink="false">awesome-ai-api:api-v36-cm:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 123ms · Models: claude, gpt, gemini, chatgpt, openai</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
     <title>#14 api.vveai.com — score 9.5</title>
     <link>https://api.vveai.com</link>
-    <guid isPermaLink="false">awesome-ai-api:api-vveai-com:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 232ms · Models: claude, gpt, gemini, chatgpt, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:api-vveai-com:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 183ms · Models: claude, gpt, gemini, chatgpt, openai</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
-    <title>#15 api.v3.cm — score 9.5</title>
-    <link>https://api.v3.cm</link>
-    <guid isPermaLink="false">awesome-ai-api:api-v3-cm:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 271ms · Models: claude, gpt, gemini, chatgpt, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <title>#15 TiMi CC — score 9.5</title>
+    <link>https://timicc.com</link>
+    <guid isPermaLink="false">awesome-ai-api:timicc-com:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 193ms · Models: gpt, openai, qwen</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
-    <title>#16 api.v36.cm — score 9.5</title>
-    <link>https://api.v36.cm</link>
-    <guid isPermaLink="false">awesome-ai-api:api-v36-cm:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 272ms · Models: claude, gpt, gemini, chatgpt, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
-  </item>
-  <item>
-    <title>#17 Aiberm — score 9.5</title>
-    <link>https://aiberm.com</link>
-    <guid isPermaLink="false">awesome-ai-api:aiberm-com:2026-12-05</guid>
-    <description>Region: global · API: verified · Engine: one-api · Latency: 286ms · Models: claude, gpt, gemini, anthropic, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
-  </item>
-  <item>
-    <title>#18 钱多多 API｜OpenAI 兼容的大模型统一接口 — score 9.5</title>
-    <link>https://aigcbest.top</link>
-    <guid isPermaLink="false">awesome-ai-api:aigcbest-top:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: dify · Latency: 291ms · Models: claude, gpt, gemini, anthropic, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
-  </item>
-  <item>
-    <title>#19 api.gpt.ge — score 9.5</title>
+    <title>#16 api.gpt.ge — score 9.5</title>
     <link>https://api.gpt.ge</link>
-    <guid isPermaLink="false">awesome-ai-api:api-gpt-ge:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: unknown · Latency: 337ms · Models: claude, gpt, gemini, chatgpt, openai</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:api-gpt-ge:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 194ms · Models: claude, gpt, gemini, chatgpt, openai</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
   <item>
-    <title>#20 Doro AI — score 9.5</title>
+    <title>#17 ePhone AI — score 9.5</title>
+    <link>https://api.ephone.ai</link>
+    <guid isPermaLink="false">awesome-ai-api:api-ephone-ai:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 251ms · Models: claude, gpt, gemini, openai, deepseek</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
+  </item>
+  <item>
+    <title>#18 Doro AI — score 9.5</title>
     <link>https://doro.lol</link>
-    <guid isPermaLink="false">awesome-ai-api:doro-lol:2026-12-05</guid>
-    <description>Region: cn · API: verified · Engine: new-api · Latency: 445ms · Models: claude, gpt, gemini, chatgpt, anthropic</description>
-    <pubDate>Sat, 05 Dec 2026 18:02:19 +0800</pubDate>
+    <guid isPermaLink="false">awesome-ai-api:doro-lol:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: new-api · Latency: 266ms · Models: claude, gpt, gemini, chatgpt, anthropic</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
+  </item>
+  <item>
+    <title>#19 Yuegle API — score 9.5</title>
+    <link>https://api.yuegle.com</link>
+    <guid isPermaLink="false">awesome-ai-api:api-yuegle-com:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: unknown · Latency: 298ms · Models: claude, gpt, gemini, chatgpt, openai</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
+  </item>
+  <item>
+    <title>#20 钱多多 API｜OpenAI 兼容的大模型统一接口 — score 9.5</title>
+    <link>https://aigcbest.top</link>
+    <guid isPermaLink="false">awesome-ai-api:aigcbest-top:2026-12-06</guid>
+    <description>Region: cn · API: verified · Engine: dify · Latency: 339ms · Models: claude, gpt, gemini, anthropic, openai</description>
+    <pubDate>Sun, 06 Dec 2026 17:45:54 +0800</pubDate>
   </item>
 </channel></rss>
