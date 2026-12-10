@@ -1,190 +1,190 @@
 rank,name,url,region,score,verdict,has_api,engine,http_status,latency_ms,real_models_count,models_signaled,payment,uptime_pct,streak_days,last_verified
-1,AIHubMix,https://aihubmix.com,global,9.9,likely_relay,Y,one-api,200,339,500,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-2,Featherless,https://featherless.ai,global,9.9,likely_relay,Y,one-api,200,405,50,gpt|openai|deepseek|qwen|mistral|llama,,93.3,0,2026-12-09
-3,Avian,https://avian.io,global,9.9,likely_relay,Y,,200,434,19,claude|gpt|anthropic|openai|deepseek,crypto,93.3,0,2026-12-09
-4,BUZZ,https://buzzai.cc,global,9.7,likely_relay,Y,one-api,200,205,0,claude|gpt|gemini|chatgpt|anthropic|openai|deepseek|grok,card,93.3,0,2026-12-09
-5,OpenRouter,https://openrouter.ai,global,9.7,likely_relay,Y,one-api,200,209,0,claude|gpt|gemini|anthropic|openai|deepseek|mistral|grok,card,93.3,0,2026-12-09
-6,云雾 API (YunWu),https://yunwu.ai,cn,9.7,likely_relay,Y,,200,338,0,claude|gpt|gemini|openai|deepseek|qwen|grok|llama,wechat,93.3,0,2026-12-09
-7,开物导航 · ifopen,https://ifopen.ai,cn,9.7,likely_relay,Y,,200,406,0,claude|gpt|chatgpt|openai|llama,crypto,93.3,0,2026-12-09
-8,Yunwu API (YUNWU.AI) · AI compute solutions for enterprises,https://api.wlai.vip,cn,9.7,likely_relay,Y,,200,426,0,claude|gpt|gemini|openai|deepseek|qwen|grok|llama,wechat,83.3,0,2026-12-09
-9,AnyRouter · Universal AI Model Router,https://anyrouter.dev,global,9.7,likely_relay,Y,one-api,200,914,0,anthropic|openai|deepseek|qwen|mistral,crypto,93.3,0,2026-12-09
-10,PackyAPI (PackyCode),https://www.packyapi.com,cn,9.6,likely_relay,Y,,200,452,0,claude|gpt|gemini|openai,wechat,93.3,0,2026-12-09
-11,呆呆兽中转站｜Claude、Codex、GLM、Kimi 折扣 API,https://www.ddshub.cc,cn,9.6,likely_relay,Y,,200,1091,0,claude|gpt|anthropic|openai,alipay|wechat|card,93.3,0,2026-12-09
-12,api.gpt.ge,https://api.gpt.ge,cn,9.5,likely_relay,Y,,200,210,0,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-13,Aiberm,https://aiberm.com,global,9.5,likely_relay,Y,one-api,200,213,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-14,api.vveai.com,https://api.vveai.com,cn,9.5,likely_relay,Y,,200,231,0,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-15,api.v36.cm,https://api.v36.cm,cn,9.5,likely_relay,Y,,200,280,0,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-16,钱多多 API｜OpenAI 兼容的大模型统一接口,https://aigcbest.top,cn,9.5,likely_relay,Y,dify,200,320,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|mistral|grok,,93.3,0,2026-12-09
-17,Yuegle API,https://api.yuegle.com,cn,9.5,likely_relay,Y,,200,329,0,claude|gpt|gemini|chatgpt|openai|deepseek|grok,,93.3,0,2026-12-09
-18,api.v3.cm,https://api.v3.cm,cn,9.5,likely_relay,Y,,200,334,0,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-19,AI派 · AI 大模型 API 中转站：Claude、GPT、Gemini 一个令牌全接入,https://api.aipaibox.com,cn,9.5,likely_relay,Y,new-api,200,400,0,claude|gpt|gemini|openai|grok,,93.3,0,2026-12-09
-20,Doro AI,https://doro.lol,cn,9.5,likely_relay,Y,new-api,200,505,0,claude|gpt|gemini|chatgpt|anthropic,,93.3,0,2026-12-09
-21,TiMi CC,https://timicc.com,cn,9.5,likely_relay,Y,,200,539,0,gpt|openai|qwen,wechat|card,93.3,0,2026-12-09
-22,ePhone AI,https://api.ephone.ai,cn,9.5,likely_relay,Y,,200,589,0,claude|gpt|gemini|openai|deepseek,,93.3,0,2026-12-09
-23,RightCode,https://www.right.codes,cn,9.5,likely_relay,Y,,200,714,0,claude|gemini|openai,card,93.3,0,2026-12-09
-24,APIMart,https://apimart.ai,global,9.5,likely_relay,Y,one-api,200,1195,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-25,DawCode,https://dawclaudecode.com,cn,9.5,likely_relay,Y,new-api,200,1477,0,claude|gpt|gemini|deepseek|grok,,90.0,0,2026-12-09
-26,便携AI聚合API,https://api.bianxieai.com,cn,9.5,likely_relay,Y,new-api,200,1633,0,claude|gemini|openai|deepseek|grok,,93.3,0,2026-12-09
-27,jeniya.cn,https://jeniya.cn,cn,9.5,likely_relay,Y,,200,2503,0,claude|gpt|chatgpt|openai|deepseek,,93.3,0,2026-12-09
-28,ClaudeCN,https://claudecn.top,cn,9.4,likely_relay,Y,,200,299,0,claude|gpt|gemini|openai,,93.3,0,2026-12-09
-29,api-featherless-ai,https://api.featherless.ai,global,9.4,likely_relay,Y,,200,364,50,,,93.3,0,2026-12-09
-30,ggwk1.online,https://www.ggwk1.online,cn,9.4,likely_relay,Y,new-api,200,417,0,claude|gpt|gemini|openai,,93.3,0,2026-12-09
-31,OhMyGPT,https://www.ohmygpt.com,global,9.4,likely_relay,Y,one-api,200,485,0,gpt|anthropic|openai|deepseek,,93.3,0,2026-12-09
-32,api-gptgod-work,https://api.gptgod.work,global,9.4,likely_relay,Y,,200,1452,208,,,93.3,0,2026-12-09
-33,api-holdai-top,https://api.holdai.top,cn,9.3,likely_relay,Y,,200,219,0,claude|gemini|openai,,90.0,0,2026-12-09
-34,api.onechats.top,https://api.onechats.top,cn,9.3,likely_relay,Y,new-api,200,350,0,claude|gemini|openai,,93.3,0,2026-12-09
-35,api.soruxgpt.com,https://api.soruxgpt.com,cn,9.3,likely_relay,Y,new-api,200,484,0,claude|gemini|openai,,93.3,0,2026-12-09
-36,api-chatfire-cn,https://api.chatfire.cn,cn,9.3,likely_relay,Y,,200,1989,0,claude|gemini|openai,,90.0,0,2026-12-09
-37,Neo API (api.oaipro.com),https://api.oaipro.com,cn,9.2,likely_relay,Y,,200,376,0,anthropic|openai,,93.3,0,2026-12-09
-38,comfly,https://ai.comfly.chat,global,9.2,likely_relay,Y,,200,836,0,gpt|openai,,93.3,0,2026-12-09
-39,Tokencloud.ai,https://ai.tokencloud.ai,global,9.2,likely_relay,Y,,200,1633,0,,wechat,93.3,0,2026-12-09
-40,zen-ai.top,https://zen-ai.top,cn,9.1,likely_relay,Y,,200,170,0,openai,,93.3,0,2026-12-09
-41,go.sbgpt.site,https://go.sbgpt.site,cn,9.1,likely_relay,Y,new-api,200,202,0,openai,,90.0,0,2026-12-09
-42,钱多多 API (api.ifopen.ai),https://api.ifopen.ai,cn,9.1,likely_relay,Y,new-api,200,303,0,openai,,93.3,0,2026-12-09
-43,GPTNB ONEAPI,https://oneapi.gptnb.ai,cn,9.1,likely_relay,Y,,200,354,0,gpt,,93.3,0,2026-12-09
-44,ai-yyds.com,https://ai-yyds.com,cn,9.1,likely_relay,Y,one-api,200,438,0,openai,,93.3,0,2026-12-09
-45,钱多多 API (api.aigcbest.top),https://api.aigcbest.top,cn,9.1,likely_relay,Y,new-api,200,439,0,openai,,93.3,0,2026-12-09
-46,钱多多 API (35.aigcbest.top),https://35.aigcbest.top,cn,9.1,likely_relay,Y,new-api,200,463,0,openai,,93.3,0,2026-12-09
-47,api.ai-yyds.com,https://api.ai-yyds.com,cn,9.1,likely_relay,Y,one-api,200,522,0,openai,,93.3,0,2026-12-09
-48,AI302 Api (api.302ai.com),https://api.302ai.com,global,9.1,likely_relay,Y,,200,809,0,gpt,,93.3,0,2026-12-09
-49,AI302 Api (api.302ai.cn),https://api.302ai.cn,global,9.1,likely_relay,Y,,200,1689,0,gpt,,93.3,0,2026-12-09
-50,new.yunai.link,https://new.yunai.link,global,9.0,likely_relay,Y,new-api,200,167,0,,,93.3,0,2026-12-09
-51,api.dzzi.ai,https://api.dzzi.ai,global,9.0,likely_relay,Y,new-api,200,184,0,,,90.0,0,2026-12-09
-52,new.xjai.cc,https://new.xjai.cc,global,9.0,likely_relay,Y,new-api,200,198,0,,,90.0,0,2026-12-09
-53,sparkcode.top,https://sparkcode.top,global,9.0,likely_relay,Y,new-api,200,237,0,,,93.3,0,2026-12-09
-54,apirouter.ai,https://apirouter.ai,global,9.0,likely_relay,Y,new-api,200,241,0,,,93.3,0,2026-12-09
-55,欢迎访问无限API,https://infai.cc,cn,9.0,likely_relay,Y,,200,252,0,,,93.3,0,2026-12-09
-56,api.gemai.cc,https://api.gemai.cc,global,9.0,likely_relay,Y,new-api,200,253,0,,,93.3,0,2026-12-09
-57,KFC V50 API,https://kfcv50.link,cn,9.0,likely_relay,Y,,200,255,0,,,93.3,0,2026-12-09
-58,LaoZhang API,https://api.laozhang.ai,global,9.0,likely_relay,Y,,200,259,0,,,93.3,0,2026-12-09
-59,404 Not Found,https://api.aabao.top,global,9.0,likely_relay,Y,,200,265,0,,,93.3,0,2026-12-09
-60,api.nekoapi.com,https://api.nekoapi.com,global,9.0,likely_relay,Y,new-api,200,271,0,,,93.3,0,2026-12-09
-61,chatapi.onechats.top,https://chatapi.onechats.top,global,9.0,likely_relay,Y,new-api,200,275,0,,,93.3,0,2026-12-09
-62,KKSJ API,https://cnapi.kksj.org,global,9.0,likely_relay,Y,new-api,200,290,0,,,93.3,0,2026-12-09
-63,Shell API (gptgod.cloud),https://gptgod.cloud,cn,9.0,likely_relay,Y,,200,293,0,,,93.3,0,2026-12-09
-64,Ai实验室,https://www.openai-labs.com,cn,9.0,likely_relay,Y,,200,308,0,,,93.3,0,2026-12-09
-65,zerocode.sbs,https://zerocode.sbs,global,9.0,likely_relay,Y,new-api,200,336,0,,,93.3,0,2026-12-09
-66,api-gptsapi-net,https://api.gptsapi.net,global,9.0,likely_relay,Y,,200,379,0,,,93.3,0,2026-12-09
-67,OneToken,https://onetoken.one,global,9.0,likely_relay,Y,new-api,200,382,0,,,93.3,0,2026-12-09
-68,api.ekan8.com,https://api.ekan8.com,global,9.0,likely_relay,Y,new-api,200,456,0,,,93.3,0,2026-12-09
-69,api.kissapi.ai,https://api.kissapi.ai,global,9.0,likely_relay,Y,new-api,200,465,0,,,93.3,0,2026-12-09
-70,Shell API (api1.zhtec.xyz),https://api1.zhtec.xyz,cn,9.0,likely_relay,Y,,200,486,0,,,83.3,0,2026-12-09
-71,api.ikuncode.cc,https://api.ikuncode.cc,global,9.0,likely_relay,Y,new-api,200,509,0,,,93.3,0,2026-12-09
-72,api.deerapi.com,https://api.deerapi.com,global,9.0,likely_relay,Y,new-api,200,512,0,,,93.3,0,2026-12-09
-73,Loading...,https://co.yes.vg,global,9.0,likely_relay,Y,,200,522,0,,,93.3,0,2026-12-09
-74,bytecatcode.org,https://www.bytecatcode.org,global,9.0,likely_relay,Y,new-api,200,559,0,,,93.3,0,2026-12-09
-75,欢迎来到 MomoAPI,https://apipro.maynor1024.live,cn,9.0,likely_relay,Y,,200,562,0,,,93.3,0,2026-12-09
-76,Xcode,https://xcode.best,global,9.0,likely_relay,Y,new-api,200,570,0,,,93.3,0,2026-12-09
-77,xeduapi.com,https://xeduapi.com,global,9.0,likely_relay,Y,new-api,200,601,0,,,93.3,0,2026-12-09
-78,MixrAI,https://api.mixrai.com,global,9.0,likely_relay,Y,new-api,200,637,0,,,93.3,0,2026-12-09
-79,Unified API,https://unifiedapi.cloud,global,9.0,likely_relay,Y,,200,649,0,,,93.3,0,2026-12-09
-80,Nio API,https://api.nio.gs,global,9.0,likely_relay,Y,new-api,200,693,0,,,93.3,0,2026-12-09
-81,api.mnapi.com,https://api.mnapi.com,global,9.0,likely_relay,Y,new-api,200,695,0,,,93.3,0,2026-12-09
-82,duckcoding.ai,https://www.duckcoding.ai,global,9.0,likely_relay,Y,new-api,200,1274,0,,,93.3,0,2026-12-09
-83,anyrouter-top,https://anyrouter.top,global,9.0,likely_relay,Y,,200,1398,0,,,93.3,0,2026-12-09
-84,Whale API,https://open.xiaojingai.com,global,9.0,likely_relay,Y,new-api,200,1672,0,,,93.3,0,2026-12-09
-85,chatfire.cn,https://chatfire.cn,global,9.0,likely_relay,Y,new-api,200,1873,0,,,86.7,0,2026-12-09
-86,LingxiCode,https://new.050602.xyz,global,9.0,likely_relay,Y,new-api,200,1890,0,,,93.3,0,2026-12-09
-87,FoxCode 老站安全公告,https://code.newcli.com,global,8.8,likely_relay,Y,,200,309,1,claude|gemini,,13.3,0,2026-12-09
-88,数标标API,https://api.ai-gaochao.cn,cn,8.7,likely_relay,Y,,200,3362,0,,,93.3,0,2026-12-09
-89,api-moonshot-cn,https://api.moonshot.cn,global,8.7,likely_relay,Y,,200,3846,0,,,93.3,0,2026-12-09
-90,ChatAnywhere (api.chatanywhere.tech),https://api.chatanywhere.tech,global,8.7,likely_relay,Y,,200,3914,0,,,93.3,0,2026-12-09
-91,ChatAnywhere (api.chatanywhere.org),https://api.chatanywhere.org,global,8.7,likely_relay,Y,,200,4198,0,,,90.0,0,2026-12-09
-92,Shell API (api.pumpkinaigc.online),https://api.pumpkinaigc.online,cn,8.6,likely_relay,Y,,200,639,0,,,76.7,0,2026-12-09
-93,CloseAI,https://www.closeai-asia.com,cn,8.2,likely_relay,N,,200,127,0,claude|gpt|gemini|chatgpt|anthropic|openai,alipay,93.3,0,2026-12-09
-94,PoloAPI-直连官转中转API,https://poloapi.com,cn,8.2,likely_relay,N,,200,171,0,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|mistral|grok|llama,wechat,93.3,0,2026-12-09
-95,AIGoCode,https://aigocode.com,cn,8.2,likely_relay,N,openrouter,200,267,0,claude|gpt|gemini|chatgpt|anthropic|openai|grok,wechat,93.3,0,2026-12-09
-96,LLM Gateway — Open-Source LLM API Gateway for 250+ Models,https://llmgateway.io,global,8.2,likely_relay,N,one-api,200,323,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen,crypto,93.3,0,2026-12-09
-97,MegaLLM,https://megallm.io,global,8.2,likely_relay,N,one-api,200,343,0,claude|gpt|gemini|anthropic|openai|mistral|grok|llama,card,93.3,0,2026-12-09
-98,大模型 API 服务平台｜国内直连中转与实时价格,https://quickrouter.ai,cn,8.2,likely_relay,N,dify,200,349,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|mistral|grok|llama,alipay|wechat|card|crypto,93.3,0,2026-12-09
-99,gpt.ge,https://gpt.ge,cn,8.2,likely_relay,N,,200,358,0,claude|gpt|gemini|chatgpt|openai|deepseek|grok,wechat,93.3,0,2026-12-09
-100,litellm-ai,https://litellm.ai,global,8.2,likely_relay,N,one-api,200,428,0,claude|gpt|gemini|anthropic|openai|mistral|llama,crypto,93.3,0,2026-12-09
-101,GitHub (QuantumNous/new-api),https://github.com/QuantumNous/new-api,self-hosted,8.2,likely_relay,N,new-api,200,563,0,claude|gemini|anthropic|openai|deepseek|qwen,crypto,93.3,0,2026-12-09
-102,GitHub (berriai/litellm),https://github.com/berriai/litellm,global,8.2,likely_relay,N,litellm,200,633,0,claude|gpt|gemini|anthropic|openai,card,93.3,0,2026-12-09
-103,GitHub (songquanpeng/one-api),https://github.com/songquanpeng/one-api,cn,8.2,likely_relay,N,one-api,200,709,0,claude|gpt|gemini|chatgpt|anthropic|openai|deepseek|mistral|llama,wechat,93.3,0,2026-12-09
-104,GitHub (helicone/helicone),https://github.com/helicone/helicone,global,8.2,likely_relay,N,one-api,200,733,0,claude|gpt|gemini|anthropic|openai|llama,card,93.3,0,2026-12-09
-105,AICodeMirror,https://www.aicodemirror.com,global,8.2,likely_relay,N,new-api,200,776,0,claude|gpt|gemini|chatgpt|anthropic|openai|deepseek|grok,alipay|wechat,90.0,0,2026-12-09
-106,GitHub (Calcium-Ion/new-api),https://github.com/Calcium-Ion/new-api,self-hosted,8.2,likely_relay,N,new-api,200,828,0,claude|gemini|anthropic|openai|deepseek|qwen,crypto,93.3,0,2026-12-09
-107,OminiGate,https://ominigate.com,global,8.2,likely_relay,N,one-api,200,864,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|mistral,card,93.3,0,2026-12-09
-108,302.AI,https://302.ai,cn,8.2,likely_relay,N,chatnext-web,200,1471,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|mistral,wechat,93.3,0,2026-12-09
-109,接口AI 一站式多模型 API 中转平台，快速集成智能应用,https://jiekou.ai,cn,8.2,likely_relay,N,,200,1693,0,claude|gpt|gemini|chatgpt|anthropic|openai|deepseek|qwen|mistral|llama,alipay|wechat|card|crypto,93.3,0,2026-12-09
-110,DeRouter,https://derouter.ai,cn,8.2,likely_relay,N,dify,200,1755,0,claude|gpt|chatgpt|anthropic|openai,alipay|wechat|card|crypto,93.3,0,2026-12-09
-111,Requesty,https://www.requesty.ai,global,8.0,likely_relay,N,one-api,200,199,0,claude|gpt|gemini|anthropic|openai|deepseek,,93.3,0,2026-12-09
-112,Poixe AI,https://poixe.com,cn,8.0,likely_relay,N,,200,243,0,claude|gpt|gemini|chatgpt|deepseek|grok,,93.3,0,2026-12-09
-113,API易,https://docs.apiyi.com,cn,8.0,likely_relay,N,,200,318,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-114,Cubence,https://cubence.com,global,8.0,likely_relay,N,,200,403,0,claude|gemini|anthropic|openai|deepseek|qwen,,93.3,0,2026-12-09
-115,GitHub (labring/FastGPT),https://github.com/labring/FastGPT,cn,8.0,likely_relay,N,fastgpt,200,682,0,claude|gpt|openai|deepseek|qwen,,93.3,0,2026-12-09
-116,GitHub (Portkey-Ai/gateway),https://github.com/Portkey-Ai/gateway,global,8.0,likely_relay,N,portkey,200,687,0,claude|gpt|gemini|anthropic|openai|mistral|llama,,93.3,0,2026-12-09
-117,HolySheep AI,https://holysheep.ai,cn,8.0,likely_relay,N,,200,844,0,claude|gpt|anthropic|openai|deepseek|qwen,,93.3,0,2026-12-09
-118,UIUIAPI,https://uiuiapi.com,cn,8.0,likely_relay,N,,200,1135,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-119,apicore-ai,https://www.apicore.ai,global,8.0,likely_relay,N,one-api,200,1325,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-120,OfoxAI,https://ofox.ai,global,8.0,likely_relay,N,one-api,200,2219,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|mistral|grok,,93.3,0,2026-12-09
-121,APIYI,https://apiyi.com,cn,7.9,likely_relay,N,,200,497,0,claude|gpt|gemini|grok,,93.3,0,2026-12-09
-122,aigc2d · AI API Relay,https://aigc2d.com,global,7.8,likely_relay,N,one-api,200,169,0,anthropic|openai|grok,,93.3,0,2026-12-09
-123,Novita AI,https://novita.ai,global,7.8,likely_relay,N,one-api,200,784,0,openai|deepseek|qwen,,93.3,0,2026-12-09
-124,apizhongzhuan.com,https://apizhongzhuan.com,cn,7.8,likely_relay,N,,200,1775,0,claude|gpt|gemini,,93.3,0,2026-12-09
-125,helicone-ai,https://helicone.ai,global,7.5,probable_relay,N,litellm,200,388,0,gemini|anthropic|openai|deepseek|mistral|llama,card,93.3,0,2026-12-09
-126,AI Chatbot,https://chatbox.ai,global,7.3,probable_relay,N,,200,519,0,claude|gpt|gemini|deepseek|qwen|grok|llama,,93.3,0,2026-12-09
-127,aimlapi-com,https://www.aimlapi.com,global,7.3,probable_relay,N,one-api,200,1051,0,claude|gemini|anthropic|openai|deepseek|qwen|grok,,93.3,0,2026-12-09
-128,azapi-com-cn,https://azapi.com.cn,cn,7.1,probable_relay,N,,200,1663,0,claude|gemini|openai,,93.3,0,2026-12-09
-129,GitHub (langfuse/langfuse),https://github.com/langfuse/langfuse,global,6.7,open_source_tool,N,dify,200,778,0,claude|gpt|anthropic|openai|llama,card,93.3,0,2026-12-09
-130,Machine Learning Models and Infrastructure,https://deepinfra.com,global,6.5,needs_review,N,,200,207,0,claude|gemini|anthropic|deepseek|qwen|mistral|llama,,90.0,0,2026-12-09
-131,Cerebras,https://www.cerebras.ai,global,6.5,needs_review,N,,200,451,0,gpt|chatgpt|anthropic|openai|qwen,,93.3,0,2026-12-09
-132,GitHub (1Panel-dev/MaxKB),https://github.com/1Panel-dev/MaxKB,global,6.5,open_source_tool,N,,200,555,0,claude|gemini|openai|deepseek|qwen|llama,,93.3,0,2026-12-09
-133,GitHub (VoltAgent/voltagent),https://github.com/VoltAgent/voltagent,global,6.5,open_source_tool,N,,200,632,0,claude|gpt|gemini|chatgpt|anthropic|openai,,93.3,0,2026-12-09
-134,Jan,https://cortex.so,global,6.5,needs_review,N,,200,748,0,claude|gpt|gemini|chatgpt|anthropic|openai|deepseek|qwen|mistral|llama,,93.3,0,2026-12-09
-135,GitHub (langgenius/dify),https://github.com/langgenius/dify,self-hosted,6.5,open_source_tool,N,dify,200,775,0,claude|gpt|openai|deepseek|mistral|llama,,93.3,0,2026-12-09
-136,CCFly,https://ccfly.codes,cn,6.4,needs_review,N,,200,178,0,claude|anthropic,crypto,93.3,0,2026-12-09
-137,Together AI,https://together.ai,global,6.4,needs_review,N,,200,410,0,gpt|openai|qwen|llama,,93.3,0,2026-12-09
-138,OpenCat,https://opencat.app,global,6.3,needs_review,N,,200,386,0,gpt|chatgpt|openai,,93.3,0,2026-12-09
-139,fireworks-ai,https://fireworks.ai,global,6.3,needs_review,N,,200,440,0,gpt|openai|deepseek,,93.3,0,2026-12-09
-140,Replicate,https://www.replicate.com,global,6.3,needs_review,N,,200,462,0,gpt|openai|grok,,93.3,0,2026-12-09
-141,All-in-one AI platform with multiple chat models,https://lorka.ai,global,6.3,needs_review,N,,200,919,0,gpt|gemini|deepseek,,93.3,0,2026-12-09
-142,dify.ai,https://dify.ai,global,6.2,needs_review,N,dify,200,235,0,,card,93.3,0,2026-12-09
-143,Deepbricks,https://deepbricks.ai,global,6.2,needs_review,N,,200,260,0,gpt|llama,,93.3,0,2026-12-09
-144,SSSAiCode — Independent AI Gateway for Developers,https://www.sssaicode.com,global,6.2,needs_review,N,,200,265,0,anthropic|openai,,93.3,0,2026-12-09
-145,Modal: The platform for production AI,https://modal.com,global,6.2,needs_review,N,,200,314,0,gpt|deepseek,,93.3,0,2026-12-09
-146,Neo API (oaipro.com),https://oaipro.com,cn,6.2,needs_review,N,,200,380,0,anthropic|openai,,93.3,0,2026-12-09
-147,Cloudflare AI Cloud,https://ai.cloudflare.com/gateway,global,6.2,needs_review,N,,200,772,0,gpt|llama,,93.3,0,2026-12-09
-148,SambaNova,https://sambanova.ai,global,6.1,needs_review,N,dify,200,256,0,openai,,93.3,0,2026-12-09
-149,The Fastest Enterprise AI Gateway,https://langdb.ai,global,6.1,needs_review,N,langdb,200,288,0,openai,,93.3,0,2026-12-09
-150,openai-sb.com,https://www.openai-sb.com,global,6.1,needs_review,N,,200,314,0,openai,,93.3,0,2026-12-09
-151,Production-scale AI with Ray,https://www.anyscale.com,global,6.1,needs_review,N,,200,323,0,llama,,93.3,0,2026-12-09
-152,API2D,https://api2d.com,global,6.1,needs_review,N,,200,349,0,openai,,93.3,0,2026-12-09
-153,siliconflow-com,https://www.siliconflow.com,global,6.1,needs_review,N,,200,356,0,gpt,,93.3,0,2026-12-09
-154,Hyperbolic — Making Global AI Compute Liquid,https://hyperbolic.xyz,global,6.1,needs_review,N,one-api,200,376,0,openai,,93.3,0,2026-12-09
-155,The AI Developer Cloud,https://runpod.io,global,6.1,needs_review,N,,200,398,0,claude,,93.3,0,2026-12-09
-156,豆子智创,https://mixrai.com,cn,6.1,needs_review,N,,200,742,0,gpt,,6.7,0,2026-12-09
-157,codesome.ai,https://codesome.ai,global,6.1,needs_review,N,,200,892,0,claude,,93.3,0,2026-12-09
-158,88code,https://88code.ai,cn,6.1,needs_review,N,,200,1317,0,claude,,93.3,0,2026-12-09
-159,AI 实验室 · 学习资料、常用工具与社群导航,https://aigc369.com,cn,6.1,needs_review,N,,200,3756,0,gpt|chatgpt,wechat,93.3,0,2026-12-09
-160,LangChain: The open agent platform to own your intelligence,https://www.langchain.com,global,6.0,needs_review,N,,200,140,0,,,93.3,0,2026-12-09
-161,Zensors,https://turnaround.ai,global,6.0,needs_review,N,,200,156,0,,,93.3,0,2026-12-09
-162,nextweb-dev,https://nextweb.dev,global,6.0,needs_review,N,,200,161,0,,,93.3,0,2026-12-09
-163,403 Forbidden,https://api.claude-code.top,global,6.0,needs_review,N,,200,200,0,,,93.3,0,2026-12-09
-164,DataRobot,https://www.datarobot.com,global,6.0,needs_review,N,,200,201,0,,,93.3,0,2026-12-09
-165,OpenPipe,https://openpipe.ai,global,6.0,needs_review,N,,200,206,0,,,93.3,0,2026-12-09
-166,token-ai-com,https://token-ai.com,global,6.0,needs_review,N,,200,208,0,,,93.3,0,2026-12-09
-167,辣椒炒肉,https://cursorai.art,global,6.0,needs_review,N,,200,211,0,,,93.3,0,2026-12-09
-168,chatgptid-com,https://chatgptid.com,global,6.0,needs_review,N,,200,220,0,,,93.3,0,2026-12-09
-169,Groq,https://groq.com,global,6.0,needs_review,N,,200,226,0,,,93.3,0,2026-12-09
-170,Production Stack for Gen AI Builders,https://portkey.ai,global,6.0,needs_review,N,portkey,200,228,0,,,93.3,0,2026-12-09
-171,Reka,https://reka.ai,global,6.0,needs_review,N,,200,235,0,,,93.3,0,2026-12-09
-172,AI compute in the cloud,https://lambda.ai,global,6.0,needs_review,N,,200,259,0,,,93.3,0,2026-12-09
-173,nextweb.fun,https://nextweb.fun,global,6.0,needs_review,N,,200,290,0,,,93.3,0,2026-12-09
-174,gptgod-online,https://gptgod.online,global,6.0,needs_review,N,,200,300,0,,,93.3,0,2026-12-09
-175,World Leader in Artificial Intelligence Computing (octo.ai),https://octo.ai,global,6.0,needs_review,N,,200,444,0,,,86.7,0,2026-12-09
-176,Connect Developers to Global GPU Compute,https://lepton.ai,global,6.0,needs_review,N,,200,471,0,,,93.3,0,2026-12-09
-177,World Leader in Artificial Intelligence Computing (octoml.ai),https://octoml.ai,global,6.0,needs_review,N,,200,483,0,,,86.7,0,2026-12-09
-178,七牛云开发者平台,https://portal.qiniu.com/ai,global,6.0,needs_review,N,,200,493,0,,,93.3,0,2026-12-09
-179,kodbase-com,https://kodbase.com,global,6.0,needs_review,N,,200,513,0,,,93.3,0,2026-12-09
-180,api-tomchat-fun,https://api.tomchat.fun,global,6.0,needs_review,N,,200,646,0,,,93.3,0,2026-12-09
-181,智谱丨BigModel 平台,https://open.bigmodel.cn,cn,6.0,needs_review,N,,200,722,0,,,93.3,0,2026-12-09
-182,Vaultwarden Web,https://ssvip.xyz,global,6.0,needs_review,N,,200,896,0,,,93.3,0,2026-12-09
-183,网站正在升级,https://foxaigc.com,global,6.0,needs_review,N,,200,939,0,,,93.3,0,2026-12-09
-184,爱好123 · 个人兴趣笔记,https://api.aihao123.cn,cn,6.0,needs_review,N,,200,984,0,,,93.3,0,2026-12-09
-185,易客API市场,https://yikeapi.com,global,6.0,needs_review,N,,200,1191,0,,,93.3,0,2026-12-09
-186,硅基流动 SiliconFlow,https://siliconflow.cn,cn,6.0,needs_review,N,,200,3145,0,deepseek,wechat,93.3,0,2026-12-09
-187,AAIFE API,https://apid.aaife.cn,cn,5.7,needs_review,N,,,12375,0,,,93.3,0,2026-12-09
-188,dofa-world,https://dofa.world,global,5.6,needs_review,N,,200,201,0,,,43.3,0,2026-12-09
-189,Não foi possível entrar · cooia Access Control,https://aigateway.vercel.app,global,5.3,needs_review,N,,200,3425,0,,,70.0,0,2026-12-09
+1,Featherless,https://featherless.ai,global,9.9,likely_relay,Y,one-api,200,166,50,gpt|openai|deepseek|qwen|mistral|llama,,90.0,0,2026-12-11
+2,AIHubMix,https://aihubmix.com,global,9.9,likely_relay,Y,one-api,200,305,500,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+3,Avian,https://avian.io,global,9.9,likely_relay,Y,,200,620,19,claude|gpt|anthropic|openai|deepseek,crypto,90.0,0,2026-12-11
+4,云雾 API (YunWu),https://yunwu.ai,cn,9.7,likely_relay,Y,,200,123,0,claude|gpt|gemini|openai|deepseek|qwen|grok|llama,wechat,90.0,0,2026-12-11
+5,OpenRouter,https://openrouter.ai,global,9.7,likely_relay,Y,one-api,200,175,0,claude|gpt|gemini|anthropic|openai|deepseek|mistral|grok,card,90.0,0,2026-12-11
+6,Yunwu API (YUNWU.AI) · AI compute solutions for enterprises,https://api.wlai.vip,cn,9.7,likely_relay,Y,,200,278,0,claude|gpt|gemini|openai|deepseek|qwen|grok|llama,wechat,83.3,0,2026-12-11
+7,开物导航 · ifopen,https://ifopen.ai,cn,9.7,likely_relay,Y,,200,444,0,claude|gpt|chatgpt|openai|llama,crypto,90.0,0,2026-12-11
+8,BUZZ,https://buzzai.cc,global,9.7,likely_relay,Y,one-api,200,518,0,claude|gpt|gemini|chatgpt|anthropic|openai|deepseek|grok,card,90.0,0,2026-12-11
+9,AnyRouter · Universal AI Model Router,https://anyrouter.dev,global,9.7,likely_relay,Y,one-api,200,1339,0,anthropic|openai|deepseek|qwen|mistral,crypto,90.0,0,2026-12-11
+10,PackyAPI (PackyCode),https://www.packyapi.com,cn,9.6,likely_relay,Y,,200,86,0,claude|gpt|gemini|openai,wechat,90.0,0,2026-12-11
+11,呆呆兽中转站｜Claude、Codex、GLM、Kimi 折扣 API,https://www.ddshub.cc,cn,9.6,likely_relay,Y,,200,697,0,claude|gpt|anthropic|openai,alipay|wechat|card,90.0,0,2026-12-11
+12,Aiberm,https://aiberm.com,global,9.5,likely_relay,Y,one-api,200,34,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+13,api.vveai.com,https://api.vveai.com,cn,9.5,likely_relay,Y,,200,194,0,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+14,TiMi CC,https://timicc.com,cn,9.5,likely_relay,Y,,200,194,0,gpt|openai|qwen,wechat|card,90.0,0,2026-12-11
+15,钱多多 API｜OpenAI 兼容的大模型统一接口,https://aigcbest.top,cn,9.5,likely_relay,Y,dify,200,218,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|mistral|grok,,90.0,0,2026-12-11
+16,Yuegle API,https://api.yuegle.com,cn,9.5,likely_relay,Y,,200,281,0,claude|gpt|gemini|chatgpt|openai|deepseek|grok,,90.0,0,2026-12-11
+17,ePhone AI,https://api.ephone.ai,cn,9.5,likely_relay,Y,,200,308,0,claude|gpt|gemini|openai|deepseek,,90.0,0,2026-12-11
+18,Doro AI,https://doro.lol,cn,9.5,likely_relay,Y,new-api,200,318,0,claude|gpt|gemini|chatgpt|anthropic,,90.0,0,2026-12-11
+19,AI派 · AI 大模型 API 中转站：Claude、GPT、Gemini 一个令牌全接入,https://api.aipaibox.com,cn,9.5,likely_relay,Y,new-api,200,369,0,claude|gpt|gemini|openai|grok,,90.0,0,2026-12-11
+20,api.v36.cm,https://api.v36.cm,cn,9.5,likely_relay,Y,,200,376,0,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+21,api.gpt.ge,https://api.gpt.ge,cn,9.5,likely_relay,Y,,200,476,0,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+22,api.v3.cm,https://api.v3.cm,cn,9.5,likely_relay,Y,,200,549,0,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+23,RightCode,https://www.right.codes,cn,9.5,likely_relay,Y,,200,863,0,claude|gemini|openai,card,90.0,0,2026-12-11
+24,jeniya.cn,https://jeniya.cn,cn,9.5,likely_relay,Y,,200,891,0,claude|gpt|chatgpt|openai|deepseek,,90.0,0,2026-12-11
+25,APIMart,https://apimart.ai,global,9.5,likely_relay,Y,one-api,200,1012,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+26,便携AI聚合API,https://api.bianxieai.com,cn,9.5,likely_relay,Y,new-api,200,1127,0,claude|gemini|openai|deepseek|grok,,90.0,0,2026-12-11
+27,DawCode,https://dawclaudecode.com,cn,9.5,likely_relay,Y,new-api,200,1308,0,claude|gpt|gemini|deepseek|grok,,86.7,0,2026-12-11
+28,api-featherless-ai,https://api.featherless.ai,global,9.4,likely_relay,Y,,200,120,50,,,90.0,0,2026-12-11
+29,OhMyGPT,https://www.ohmygpt.com,global,9.4,likely_relay,Y,one-api,200,236,0,gpt|anthropic|openai|deepseek,,90.0,0,2026-12-11
+30,ClaudeCN,https://claudecn.top,cn,9.4,likely_relay,Y,,200,384,0,claude|gpt|gemini|openai,,90.0,0,2026-12-11
+31,ggwk1.online,https://www.ggwk1.online,cn,9.4,likely_relay,Y,new-api,200,552,0,claude|gpt|gemini|openai,,90.0,0,2026-12-11
+32,api-gptgod-work,https://api.gptgod.work,global,9.4,likely_relay,Y,,200,582,208,,,90.0,0,2026-12-11
+33,api-holdai-top,https://api.holdai.top,cn,9.3,likely_relay,Y,,200,184,0,claude|gemini|openai,,86.7,0,2026-12-11
+34,api.onechats.top,https://api.onechats.top,cn,9.3,likely_relay,Y,new-api,200,204,0,claude|gemini|openai,,90.0,0,2026-12-11
+35,api.soruxgpt.com,https://api.soruxgpt.com,cn,9.3,likely_relay,Y,new-api,200,256,0,claude|gemini|openai,,90.0,0,2026-12-11
+36,api-chatfire-cn,https://api.chatfire.cn,cn,9.3,likely_relay,Y,,200,831,0,claude|gemini|openai,,86.7,0,2026-12-11
+37,Neo API (api.oaipro.com),https://api.oaipro.com,cn,9.2,likely_relay,Y,,200,195,0,anthropic|openai,,90.0,0,2026-12-11
+38,comfly,https://ai.comfly.chat,global,9.2,likely_relay,Y,,200,1196,0,gpt|openai,,90.0,0,2026-12-11
+39,Tokencloud.ai,https://ai.tokencloud.ai,global,9.2,likely_relay,Y,,200,1357,0,,wechat,90.0,0,2026-12-11
+40,ai-yyds.com,https://ai-yyds.com,cn,9.1,likely_relay,Y,one-api,200,153,0,openai,,90.0,0,2026-12-11
+41,钱多多 API (api.ifopen.ai),https://api.ifopen.ai,cn,9.1,likely_relay,Y,new-api,200,181,0,openai,,90.0,0,2026-12-11
+42,api.ai-yyds.com,https://api.ai-yyds.com,cn,9.1,likely_relay,Y,one-api,200,198,0,openai,,90.0,0,2026-12-11
+43,zen-ai.top,https://zen-ai.top,cn,9.1,likely_relay,Y,,200,293,0,openai,,90.0,0,2026-12-11
+44,GPTNB ONEAPI,https://oneapi.gptnb.ai,cn,9.1,likely_relay,Y,,200,434,0,gpt,,90.0,0,2026-12-11
+45,AI302 Api (api.302ai.com),https://api.302ai.com,global,9.1,likely_relay,Y,,200,634,0,gpt,,90.0,0,2026-12-11
+46,钱多多 API (api.aigcbest.top),https://api.aigcbest.top,cn,9.1,likely_relay,Y,new-api,200,690,0,openai,,90.0,0,2026-12-11
+47,钱多多 API (35.aigcbest.top),https://35.aigcbest.top,cn,9.1,likely_relay,Y,new-api,200,703,0,openai,,90.0,0,2026-12-11
+48,AI302 Api (api.302ai.cn),https://api.302ai.cn,global,9.1,likely_relay,Y,,200,1578,0,gpt,,90.0,0,2026-12-11
+49,欢迎访问无限API,https://infai.cc,cn,9.0,likely_relay,Y,,200,60,0,,,90.0,0,2026-12-11
+50,LaoZhang API,https://api.laozhang.ai,global,9.0,likely_relay,Y,,200,130,0,,,90.0,0,2026-12-11
+51,new.yunai.link,https://new.yunai.link,global,9.0,likely_relay,Y,new-api,200,140,0,,,90.0,0,2026-12-11
+52,404 Not Found,https://api.aabao.top,global,9.0,likely_relay,Y,,200,148,0,,,90.0,0,2026-12-11
+53,api.nekoapi.com,https://api.nekoapi.com,global,9.0,likely_relay,Y,new-api,200,158,0,,,90.0,0,2026-12-11
+54,chatapi.onechats.top,https://chatapi.onechats.top,global,9.0,likely_relay,Y,new-api,200,162,0,,,90.0,0,2026-12-11
+55,api.dzzi.ai,https://api.dzzi.ai,global,9.0,likely_relay,Y,new-api,200,168,0,,,86.7,0,2026-12-11
+56,api-gptsapi-net,https://api.gptsapi.net,global,9.0,likely_relay,Y,,200,184,0,,,90.0,0,2026-12-11
+57,zerocode.sbs,https://zerocode.sbs,global,9.0,likely_relay,Y,new-api,200,200,0,,,90.0,0,2026-12-11
+58,KFC V50 API,https://kfcv50.link,cn,9.0,likely_relay,Y,,200,217,0,,,90.0,0,2026-12-11
+59,Nio API,https://api.nio.gs,global,9.0,likely_relay,Y,new-api,200,219,0,,,90.0,0,2026-12-11
+60,api.deerapi.com,https://api.deerapi.com,global,9.0,likely_relay,Y,new-api,200,224,0,,,90.0,0,2026-12-11
+61,OneToken,https://onetoken.one,global,9.0,likely_relay,Y,new-api,200,234,0,,,90.0,0,2026-12-11
+62,mnapi.com,https://www.mnapi.com,global,9.0,likely_relay,Y,new-api,200,250,0,,,,,2026-12-11
+63,欢迎来到 MomoAPI,https://apipro.maynor1024.live,cn,9.0,likely_relay,Y,,200,252,0,,,90.0,0,2026-12-11
+64,api.kissapi.ai,https://api.kissapi.ai,global,9.0,likely_relay,Y,new-api,200,257,0,,,90.0,0,2026-12-11
+65,api.ekan8.com,https://api.ekan8.com,global,9.0,likely_relay,Y,new-api,200,263,0,,,90.0,0,2026-12-11
+66,Shell API (gptgod.cloud),https://gptgod.cloud,cn,9.0,likely_relay,Y,,200,268,0,,,90.0,0,2026-12-11
+67,Shell API (api1.zhtec.xyz),https://api1.zhtec.xyz,cn,9.0,likely_relay,Y,,200,287,0,,,80.0,0,2026-12-11
+68,Ai实验室,https://www.openai-labs.com,cn,9.0,likely_relay,Y,,200,303,0,,,90.0,0,2026-12-11
+69,api.gemai.cc,https://api.gemai.cc,global,9.0,likely_relay,Y,new-api,200,303,0,,,90.0,0,2026-12-11
+70,apirouter.ai,https://apirouter.ai,global,9.0,likely_relay,Y,new-api,200,325,0,,,90.0,0,2026-12-11
+71,KKSJ API,https://cnapi.kksj.org,global,9.0,likely_relay,Y,new-api,200,407,0,,,90.0,0,2026-12-11
+72,sparkcode.top,https://sparkcode.top,global,9.0,likely_relay,Y,new-api,200,429,0,,,90.0,0,2026-12-11
+73,api.mnapi.com,https://api.mnapi.com,global,9.0,likely_relay,Y,new-api,200,502,0,,,90.0,0,2026-12-11
+74,xeduapi.com,https://xeduapi.com,global,9.0,likely_relay,Y,new-api,200,551,0,,,90.0,0,2026-12-11
+75,Loading...,https://co.yes.vg,global,9.0,likely_relay,Y,,200,560,0,,,90.0,0,2026-12-11
+76,Unified API,https://unifiedapi.cloud,global,9.0,likely_relay,Y,,200,589,0,,,90.0,0,2026-12-11
+77,api.ikuncode.cc,https://api.ikuncode.cc,global,9.0,likely_relay,Y,new-api,200,601,0,,,90.0,0,2026-12-11
+78,MixrAI,https://api.mixrai.com,global,9.0,likely_relay,Y,new-api,200,626,0,,,90.0,0,2026-12-11
+79,数标标API,https://api.ai-gaochao.cn,cn,9.0,likely_relay,Y,,200,659,0,,,90.0,0,2026-12-11
+80,chatfire.cn,https://chatfire.cn,global,9.0,likely_relay,Y,new-api,200,663,0,,,83.3,0,2026-12-11
+81,Xcode,https://xcode.best,global,9.0,likely_relay,Y,new-api,200,672,0,,,90.0,0,2026-12-11
+82,Whale API,https://open.xiaojingai.com,global,9.0,likely_relay,Y,new-api,200,958,0,,,90.0,0,2026-12-11
+83,anyrouter-top,https://anyrouter.top,global,9.0,likely_relay,Y,,200,1027,0,,,90.0,0,2026-12-11
+84,api-moonshot-cn,https://api.moonshot.cn,global,9.0,likely_relay,Y,,200,1223,0,,,90.0,0,2026-12-11
+85,duckcoding.ai,https://www.duckcoding.ai,global,9.0,likely_relay,Y,new-api,200,1293,0,,,90.0,0,2026-12-11
+86,ChatAnywhere (api.chatanywhere.org),https://api.chatanywhere.org,global,9.0,likely_relay,Y,,200,1301,0,,,86.7,0,2026-12-11
+87,bytecatcode.org,https://www.bytecatcode.org,global,9.0,likely_relay,Y,new-api,200,1336,0,,,90.0,0,2026-12-11
+88,ChatAnywhere (api.chatanywhere.tech),https://api.chatanywhere.tech,global,9.0,likely_relay,Y,,200,1598,0,,,90.0,0,2026-12-11
+89,LingxiCode,https://new.050602.xyz,global,9.0,likely_relay,Y,new-api,200,1660,0,,,90.0,0,2026-12-11
+90,FoxCode 老站安全公告,https://code.newcli.com,global,8.8,likely_relay,Y,,200,331,1,claude|gemini,,16.7,0,2026-12-11
+91,Shell API (api.pumpkinaigc.online),https://api.pumpkinaigc.online,cn,8.6,likely_relay,Y,,200,614,0,,,73.3,0,2026-12-11
+92,LLM Gateway — Open-Source LLM API Gateway for 250+ Models,https://llmgateway.io,global,8.2,likely_relay,N,one-api,200,168,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen,crypto,90.0,0,2026-12-11
+93,CloseAI,https://www.closeai-asia.com,cn,8.2,likely_relay,N,,200,231,0,claude|gpt|gemini|chatgpt|anthropic|openai,alipay,90.0,0,2026-12-11
+94,MegaLLM,https://megallm.io,global,8.2,likely_relay,N,one-api,200,300,0,claude|gpt|gemini|anthropic|openai|mistral|grok|llama,card,90.0,0,2026-12-11
+95,litellm-ai,https://litellm.ai,global,8.2,likely_relay,N,one-api,200,315,0,claude|gpt|gemini|anthropic|openai|mistral|llama,crypto,90.0,0,2026-12-11
+96,PoloAPI-直连官转中转API,https://poloapi.com,cn,8.2,likely_relay,N,,200,440,0,claude|gpt|gemini|chatgpt|openai|deepseek|qwen|mistral|grok|llama,wechat,90.0,0,2026-12-11
+97,gpt.ge,https://gpt.ge,cn,8.2,likely_relay,N,,200,491,0,claude|gpt|gemini|chatgpt|openai|deepseek|grok,wechat,90.0,0,2026-12-11
+98,AICodeMirror,https://www.aicodemirror.com,global,8.2,likely_relay,N,new-api,200,502,0,claude|gpt|gemini|chatgpt|anthropic|openai|deepseek|grok,alipay|wechat,86.7,0,2026-12-11
+99,大模型 API 服务平台｜国内直连中转与实时价格,https://quickrouter.ai,cn,8.2,likely_relay,N,dify,200,554,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|mistral|grok|llama,alipay|wechat|card|crypto,90.0,0,2026-12-11
+100,GitHub (songquanpeng/one-api),https://github.com/songquanpeng/one-api,cn,8.2,likely_relay,N,one-api,200,591,0,claude|gpt|gemini|chatgpt|anthropic|openai|deepseek|mistral|llama,wechat,90.0,0,2026-12-11
+101,GitHub (berriai/litellm),https://github.com/berriai/litellm,global,8.2,likely_relay,N,litellm,200,593,0,claude|gpt|gemini|anthropic|openai,card,90.0,0,2026-12-11
+102,GitHub (helicone/helicone),https://github.com/helicone/helicone,global,8.2,likely_relay,N,one-api,200,647,0,claude|gpt|gemini|anthropic|openai|llama,card,90.0,0,2026-12-11
+103,GitHub (QuantumNous/new-api),https://github.com/QuantumNous/new-api,self-hosted,8.2,likely_relay,N,new-api,200,679,0,claude|gemini|anthropic|openai|deepseek|qwen,crypto,90.0,0,2026-12-11
+104,GitHub (Calcium-Ion/new-api),https://github.com/Calcium-Ion/new-api,self-hosted,8.2,likely_relay,N,new-api,200,694,0,claude|gemini|anthropic|openai|deepseek|qwen,crypto,90.0,0,2026-12-11
+105,AIGoCode,https://aigocode.com,cn,8.2,likely_relay,N,openrouter,200,843,0,claude|gpt|gemini|chatgpt|anthropic|openai|grok,wechat,90.0,0,2026-12-11
+106,OminiGate,https://ominigate.com,global,8.2,likely_relay,N,one-api,200,857,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|mistral,card,90.0,0,2026-12-11
+107,DeRouter,https://derouter.ai,cn,8.2,likely_relay,N,dify,200,1099,0,claude|gpt|chatgpt|anthropic|openai,alipay|wechat|card|crypto,90.0,0,2026-12-11
+108,302.AI,https://302.ai,cn,8.2,likely_relay,N,chatnext-web,200,1247,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|mistral,wechat,90.0,0,2026-12-11
+109,接口AI 一站式多模型 API 中转平台，快速集成智能应用,https://jiekou.ai,cn,8.1,likely_relay,N,,200,1694,0,claude|gemini|anthropic|openai,alipay|wechat|card|crypto,90.0,0,2026-12-11
+110,API易,https://docs.apiyi.com,cn,8.0,likely_relay,N,,200,157,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+111,Requesty,https://www.requesty.ai,global,8.0,likely_relay,N,one-api,200,199,0,claude|gpt|gemini|anthropic|openai|deepseek,,90.0,0,2026-12-11
+112,Cubence,https://cubence.com,global,8.0,likely_relay,N,,200,220,0,claude|gemini|anthropic|openai|deepseek|qwen,,90.0,0,2026-12-11
+113,Poixe AI,https://poixe.com,cn,8.0,likely_relay,N,,200,251,0,claude|gpt|gemini|chatgpt|deepseek|grok,,90.0,0,2026-12-11
+114,GitHub (labring/FastGPT),https://github.com/labring/FastGPT,cn,8.0,likely_relay,N,fastgpt,200,674,0,claude|gpt|openai|deepseek|qwen,,90.0,0,2026-12-11
+115,HolySheep AI,https://holysheep.ai,cn,8.0,likely_relay,N,,200,772,0,claude|gpt|anthropic|openai|deepseek|qwen,,90.0,0,2026-12-11
+116,GitHub (Portkey-Ai/gateway),https://github.com/Portkey-Ai/gateway,global,8.0,likely_relay,N,portkey,200,832,0,claude|gpt|gemini|anthropic|openai|mistral|llama,,90.0,0,2026-12-11
+117,apicore-ai,https://www.apicore.ai,global,8.0,likely_relay,N,one-api,200,881,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+118,UIUIAPI,https://uiuiapi.com,cn,8.0,likely_relay,N,,200,1017,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+119,OfoxAI,https://ofox.ai,global,8.0,likely_relay,N,one-api,200,1522,0,claude|gpt|gemini|anthropic|openai|deepseek|qwen|mistral|grok,,90.0,0,2026-12-11
+120,APIYI,https://apiyi.com,cn,7.9,likely_relay,N,,200,248,0,claude|gpt|gemini|grok,,90.0,0,2026-12-11
+121,aigc2d · AI API Relay,https://aigc2d.com,global,7.8,likely_relay,N,one-api,200,115,0,anthropic|openai|grok,,90.0,0,2026-12-11
+122,Novita AI,https://novita.ai,global,7.8,likely_relay,N,one-api,200,552,0,openai|deepseek|qwen,,90.0,0,2026-12-11
+123,apizhongzhuan.com,https://apizhongzhuan.com,cn,7.8,likely_relay,N,,200,1716,0,claude|gpt|gemini,,90.0,0,2026-12-11
+124,helicone-ai,https://helicone.ai,global,7.5,probable_relay,N,litellm,200,371,0,gemini|anthropic|openai|deepseek|mistral|llama,card,90.0,0,2026-12-11
+125,aimlapi-com,https://www.aimlapi.com,global,7.3,probable_relay,N,one-api,200,389,0,claude|gemini|anthropic|openai|deepseek|qwen|grok,,90.0,0,2026-12-11
+126,AI Chatbot,https://chatbox.ai,global,7.3,probable_relay,N,,200,736,0,claude|gpt|gemini|deepseek|qwen|grok|llama,,90.0,0,2026-12-11
+127,azapi-com-cn,https://azapi.com.cn,cn,7.1,probable_relay,N,,200,448,0,claude|gemini|openai,,90.0,0,2026-12-11
+128,GitHub (langfuse/langfuse),https://github.com/langfuse/langfuse,global,6.7,open_source_tool,N,dify,200,596,0,claude|gpt|anthropic|openai|llama,card,90.0,0,2026-12-11
+129,Machine Learning Models and Infrastructure,https://deepinfra.com,global,6.5,needs_review,N,,200,94,0,claude|gemini|anthropic|deepseek|mistral|llama,,86.7,0,2026-12-11
+130,Cerebras,https://www.cerebras.ai,global,6.5,needs_review,N,,200,411,0,gpt|chatgpt|anthropic|openai|qwen,,90.0,0,2026-12-11
+131,Jan,https://cortex.so,global,6.5,needs_review,N,,200,502,0,claude|gpt|gemini|chatgpt|anthropic|openai|deepseek|qwen|mistral|llama,,90.0,0,2026-12-11
+132,GitHub (langgenius/dify),https://github.com/langgenius/dify,self-hosted,6.5,open_source_tool,N,dify,200,537,0,claude|gpt|openai|deepseek|mistral|llama,,90.0,0,2026-12-11
+133,GitHub (VoltAgent/voltagent),https://github.com/VoltAgent/voltagent,global,6.5,open_source_tool,N,,200,595,0,claude|gpt|gemini|chatgpt|anthropic|openai,,90.0,0,2026-12-11
+134,CCFly,https://ccfly.codes,cn,6.4,needs_review,N,,200,166,0,claude|anthropic,crypto,90.0,0,2026-12-11
+135,Own your specialized intelligence,https://fireworks.ai,global,6.4,needs_review,N,,200,357,0,gpt|chatgpt|openai|deepseek,,90.0,0,2026-12-11
+136,Together AI,https://together.ai,global,6.4,needs_review,N,,200,377,0,gpt|openai|qwen|llama,,90.0,0,2026-12-11
+137,GitHub (1Panel-dev/MaxKB),https://github.com/1Panel-dev/MaxKB,global,6.4,open_source_tool,N,dify,200,614,0,claude|deepseek|qwen|llama,,90.0,0,2026-12-11
+138,AI 实验室 · 学习资料、常用工具与社群导航,https://aigc369.com,cn,6.4,needs_review,N,,200,1403,0,gpt|chatgpt,wechat,90.0,0,2026-12-11
+139,OpenCat,https://opencat.app,global,6.3,needs_review,N,,200,241,0,gpt|chatgpt|openai,,90.0,0,2026-12-11
+140,Replicate,https://www.replicate.com,global,6.3,needs_review,N,,200,454,0,gpt|openai|grok,,90.0,0,2026-12-11
+141,All-in-one AI platform with multiple chat models,https://lorka.ai,global,6.3,needs_review,N,,200,972,0,gpt|gemini|deepseek,,90.0,0,2026-12-11
+142,硅基流动 SiliconFlow,https://siliconflow.cn,cn,6.3,needs_review,N,,200,2946,0,deepseek,wechat,90.0,0,2026-12-11
+143,dify.ai,https://dify.ai,global,6.2,needs_review,N,dify,200,96,0,,card,90.0,0,2026-12-11
+144,SSSAiCode — Independent AI Gateway for Developers,https://www.sssaicode.com,global,6.2,needs_review,N,,200,131,0,anthropic|openai,,90.0,0,2026-12-11
+145,Deepbricks,https://deepbricks.ai,global,6.2,needs_review,N,,200,209,0,gpt|llama,,90.0,0,2026-12-11
+146,Neo API (oaipro.com),https://oaipro.com,cn,6.2,needs_review,N,,200,217,0,anthropic|openai,,90.0,0,2026-12-11
+147,Modal: The platform for production AI,https://modal.com,global,6.2,needs_review,N,,200,497,0,gpt|deepseek,,90.0,0,2026-12-11
+148,Cloudflare AI Cloud,https://ai.cloudflare.com/gateway,global,6.2,needs_review,N,,200,759,0,gpt|llama,,90.0,0,2026-12-11
+149,SambaNova,https://sambanova.ai,global,6.1,needs_review,N,dify,200,122,0,openai,,90.0,0,2026-12-11
+150,siliconflow-com,https://www.siliconflow.com,global,6.1,needs_review,N,,200,150,0,gpt,,90.0,0,2026-12-11
+151,openai-sb.com,https://www.openai-sb.com,global,6.1,needs_review,N,,200,171,0,openai,,90.0,0,2026-12-11
+152,The Fastest Enterprise AI Gateway,https://langdb.ai,global,6.1,needs_review,N,langdb,200,263,0,openai,,90.0,0,2026-12-11
+153,API2D,https://api2d.com,global,6.1,needs_review,N,,200,265,0,openai,,90.0,0,2026-12-11
+154,Hyperbolic — Making Global AI Compute Liquid,https://hyperbolic.xyz,global,6.1,needs_review,N,one-api,200,290,0,openai,,90.0,0,2026-12-11
+155,The AI Developer Cloud,https://runpod.io,global,6.1,needs_review,N,,200,343,0,claude,,90.0,0,2026-12-11
+156,Production-scale AI with Ray,https://www.anyscale.com,global,6.1,needs_review,N,,200,573,0,llama,,90.0,0,2026-12-11
+157,codesome.ai,https://codesome.ai,global,6.1,needs_review,N,,200,981,0,claude,,90.0,0,2026-12-11
+158,88code,https://88code.ai,cn,6.1,needs_review,N,,200,1079,0,claude,,90.0,0,2026-12-11
+159,token-ai-com,https://token-ai.com,global,6.0,needs_review,N,,200,68,0,,,90.0,0,2026-12-11
+160,Production Stack for Gen AI Builders,https://portkey.ai,global,6.0,needs_review,N,portkey,200,80,0,,,90.0,0,2026-12-11
+161,chatgptid-com,https://chatgptid.com,global,6.0,needs_review,N,,200,91,0,,,90.0,0,2026-12-11
+162,LangChain: The open agent platform to own your intelligence,https://www.langchain.com,global,6.0,needs_review,N,,200,117,0,,,90.0,0,2026-12-11
+163,DataRobot,https://www.datarobot.com,global,6.0,needs_review,N,,200,123,0,,,90.0,0,2026-12-11
+164,OpenPipe,https://openpipe.ai,global,6.0,needs_review,N,,200,148,0,,,90.0,0,2026-12-11
+165,AI compute in the cloud,https://lambda.ai,global,6.0,needs_review,N,,200,151,0,,,90.0,0,2026-12-11
+166,403 Forbidden,https://api.claude-code.top,global,6.0,needs_review,N,,200,170,0,,,90.0,0,2026-12-11
+167,Groq,https://groq.com,global,6.0,needs_review,N,,200,180,0,,,90.0,0,2026-12-11
+168,nextweb.fun,https://nextweb.fun,global,6.0,needs_review,N,,200,189,0,,,90.0,0,2026-12-11
+169,Reka,https://reka.ai,global,6.0,needs_review,N,,200,200,0,,,90.0,0,2026-12-11
+170,Connect Developers to Global GPU Compute,https://lepton.ai,global,6.0,needs_review,N,,200,228,0,,,90.0,0,2026-12-11
+171,gptgod-online,https://gptgod.online,global,6.0,needs_review,N,,200,236,0,,,90.0,0,2026-12-11
+172,辣椒炒肉,https://cursorai.art,global,6.0,needs_review,N,,200,240,0,,,90.0,0,2026-12-11
+173,智谱丨BigModel 平台,https://open.bigmodel.cn,cn,6.0,needs_review,N,,200,270,0,,,90.0,0,2026-12-11
+174,Zensors,https://turnaround.ai,global,6.0,needs_review,N,,200,271,0,,,90.0,0,2026-12-11
+175,nextweb-dev,https://nextweb.dev,global,6.0,needs_review,N,,200,433,0,,,90.0,0,2026-12-11
+176,World Leader in Artificial Intelligence Computing (octoml.ai),https://octoml.ai,global,6.0,needs_review,N,,200,574,0,,,83.3,0,2026-12-11
+177,World Leader in Artificial Intelligence Computing (octo.ai),https://octo.ai,global,6.0,needs_review,N,,200,575,0,,,83.3,0,2026-12-11
+178,Vaultwarden Web,https://ssvip.xyz,global,6.0,needs_review,N,,200,640,0,,,90.0,0,2026-12-11
+179,AI世界 — 7×24 AI 快讯,https://aiclaude.site,cn,6.0,needs_review,N,,200,657,0,,,,,2026-12-11
+180,爱好123 · 个人兴趣笔记,https://api.aihao123.cn,cn,6.0,needs_review,N,,200,774,0,,,90.0,0,2026-12-11
+181,网站正在升级,https://foxaigc.com,global,6.0,needs_review,N,,200,799,0,,,90.0,0,2026-12-11
+182,kodbase-com,https://kodbase.com,global,6.0,needs_review,N,,200,833,0,,,90.0,0,2026-12-11
+183,api-tomchat-fun,https://api.tomchat.fun,global,6.0,needs_review,N,,200,851,0,,,90.0,0,2026-12-11
+184,七牛云开发者平台,https://portal.qiniu.com/ai,global,6.0,needs_review,N,,200,1341,0,,,90.0,0,2026-12-11
+185,易客API市场,https://yikeapi.com,global,6.0,needs_review,N,,200,1479,0,,,90.0,0,2026-12-11
+186,豆子智创,https://mixrai.com,cn,5.7,needs_review,N,,200,699,0,gpt,,10.0,0,2026-12-11
+187,AAIFE API,https://apid.aaife.cn,cn,5.7,needs_review,N,,,12287,0,,,90.0,0,2026-12-11
+188,dofa-world,https://dofa.world,global,5.6,needs_review,N,,200,119,0,,,46.7,0,2026-12-11
+189,Não foi possível entrar · cooia Access Control,https://aigateway.vercel.app,global,5.6,needs_review,N,,200,1922,0,,,66.7,0,2026-12-11
