@@ -1,13 +1,21 @@
 {
   "window_days": 30,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "gateways": {
+    "https://yunwu.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 324,
+      "streak_days": 0
+    },
     "https://buzzai.cc": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 288,
+      "avg_latency_ms": 309,
       "streak_days": 0
     },
     "https://featherless.ai": {
@@ -15,23 +23,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 187,
-      "streak_days": 0
-    },
-    "https://avian.io": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 332,
-      "streak_days": 0
-    },
-    "https://anyrouter.dev": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 562,
+      "avg_latency_ms": 186,
       "streak_days": 0
     },
     "https://openrouter.ai": {
@@ -42,20 +34,28 @@
       "avg_latency_ms": 183,
       "streak_days": 0
     },
+    "https://www.packyapi.com": {
+      "samples": 12,
+      "window_days": 30,
+      "uptime_pct": 40.0,
+      "api_uptime_pct": 40.0,
+      "avg_latency_ms": 183,
+      "streak_days": 0
+    },
+    "https://anyrouter.dev": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 587,
+      "streak_days": 0
+    },
     "https://aihubmix.com": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 312,
-      "streak_days": 0
-    },
-    "https://www.packyapi.com": {
-      "samples": 13,
-      "window_days": 30,
-      "uptime_pct": 43.3,
-      "api_uptime_pct": 43.3,
-      "avg_latency_ms": 199,
+      "avg_latency_ms": 314,
       "streak_days": 0
     },
     "https://ifopen.ai": {
@@ -63,15 +63,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 396,
+      "avg_latency_ms": 394,
       "streak_days": 0
     },
-    "https://yunwu.ai": {
+    "https://avian.io": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 339,
+      "avg_latency_ms": 347,
       "streak_days": 0
     },
     "https://www.ddshub.cc": {
@@ -79,31 +79,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 898,
-      "streak_days": 0
-    },
-    "https://api.vveai.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 203,
-      "streak_days": 0
-    },
-    "https://api.yuegle.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 545,
-      "streak_days": 0
-    },
-    "https://api.v36.cm": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 316,
+      "avg_latency_ms": 887,
       "streak_days": 0
     },
     "https://aiberm.com": {
@@ -111,23 +87,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 219,
+      "avg_latency_ms": 211,
       "streak_days": 0
     },
-    "https://api.ephone.ai": {
+    "https://api.v36.cm": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 325,
-      "streak_days": 0
-    },
-    "https://aigcbest.top": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 347,
+      "avg_latency_ms": 324,
       "streak_days": 0
     },
     "https://api.v3.cm": {
@@ -138,12 +106,20 @@
       "avg_latency_ms": 283,
       "streak_days": 0
     },
+    "https://api.vveai.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 200,
+      "streak_days": 0
+    },
     "https://api.gpt.ge": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 323,
+      "avg_latency_ms": 321,
       "streak_days": 0
     },
     "https://doro.lol": {
@@ -151,15 +127,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 499,
+      "avg_latency_ms": 495,
       "streak_days": 0
     },
-    "https://api.aipaibox.com": {
+    "https://aigcbest.top": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 453,
+      "avg_latency_ms": 351,
       "streak_days": 0
     },
     "https://timicc.com": {
@@ -167,7 +143,31 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 370,
+      "avg_latency_ms": 360,
+      "streak_days": 0
+    },
+    "https://api.yuegle.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 553,
+      "streak_days": 0
+    },
+    "https://api.aipaibox.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 451,
+      "streak_days": 0
+    },
+    "https://api.ephone.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 319,
       "streak_days": 0
     },
     "https://www.right.codes": {
@@ -175,7 +175,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 788,
+      "avg_latency_ms": 794,
       "streak_days": 0
     },
     "https://apimart.ai": {
@@ -183,7 +183,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 1057,
+      "avg_latency_ms": 1046,
       "streak_days": 0
     },
     "https://jeniya.cn": {
@@ -191,7 +191,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 1289,
+      "avg_latency_ms": 1268,
       "streak_days": 0
     },
     "https://api.bianxieai.com": {
@@ -199,23 +199,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 1684,
-      "streak_days": 0
-    },
-    "https://api.featherless.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 257,
-      "streak_days": 0
-    },
-    "https://www.ggwk1.online": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 334,
+      "avg_latency_ms": 1673,
       "streak_days": 0
     },
     "https://claudecn.top": {
@@ -223,7 +207,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 276,
+      "avg_latency_ms": 278,
       "streak_days": 0
     },
     "https://www.ohmygpt.com": {
@@ -231,7 +215,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 396,
+      "avg_latency_ms": 388,
       "streak_days": 0
     },
     "https://api.wlai.vip": {
@@ -239,7 +223,23 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 463,
+      "avg_latency_ms": 454,
+      "streak_days": 0
+    },
+    "https://api.featherless.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 258,
+      "streak_days": 0
+    },
+    "https://www.ggwk1.online": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 351,
       "streak_days": 0
     },
     "https://api.gptgod.work": {
@@ -247,7 +247,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 732,
+      "avg_latency_ms": 728,
       "streak_days": 0
     },
     "https://api.onechats.top": {
@@ -255,15 +255,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 216,
-      "streak_days": 0
-    },
-    "https://api.chatfire.cn": {
-      "samples": 25,
-      "window_days": 30,
-      "uptime_pct": 83.3,
-      "api_uptime_pct": 83.3,
-      "avg_latency_ms": 1643,
+      "avg_latency_ms": 213,
       "streak_days": 0
     },
     "https://api.soruxgpt.com": {
@@ -271,7 +263,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 327,
+      "avg_latency_ms": 317,
+      "streak_days": 0
+    },
+    "https://api.chatfire.cn": {
+      "samples": 25,
+      "window_days": 30,
+      "uptime_pct": 83.3,
+      "api_uptime_pct": 83.3,
+      "avg_latency_ms": 1668,
       "streak_days": 0
     },
     "https://api.mnapi.com": {
@@ -287,7 +287,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 1061,
+      "avg_latency_ms": 1064,
       "streak_days": 0
     },
     "https://ai.tokencloud.ai": {
@@ -295,15 +295,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 1514,
-      "streak_days": 0
-    },
-    "https://zen-ai.top": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 197,
+      "avg_latency_ms": 1501,
       "streak_days": 0
     },
     "https://oneapi.gptnb.ai": {
@@ -311,15 +303,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 357,
+      "avg_latency_ms": 360,
       "streak_days": 0
     },
-    "https://api.ifopen.ai": {
+    "https://zen-ai.top": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 325,
+      "avg_latency_ms": 205,
       "streak_days": 0
     },
     "https://35.aigcbest.top": {
@@ -327,7 +319,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 458,
+      "avg_latency_ms": 462,
+      "streak_days": 0
+    },
+    "https://api.ifopen.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 321,
       "streak_days": 0
     },
     "https://api.aigcbest.top": {
@@ -335,71 +335,47 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 524,
+      "avg_latency_ms": 530,
       "streak_days": 0
     },
     "https://api.302ai.com": {
-      "samples": 13,
+      "samples": 12,
       "window_days": 30,
-      "uptime_pct": 43.3,
-      "api_uptime_pct": 43.3,
-      "avg_latency_ms": 726,
+      "uptime_pct": 40.0,
+      "api_uptime_pct": 40.0,
+      "avg_latency_ms": 719,
       "streak_days": 0
     },
     "https://api.302ai.cn": {
-      "samples": 13,
+      "samples": 12,
       "window_days": 30,
-      "uptime_pct": 43.3,
-      "api_uptime_pct": 43.3,
-      "avg_latency_ms": 1604,
+      "uptime_pct": 40.0,
+      "api_uptime_pct": 40.0,
+      "avg_latency_ms": 1611,
       "streak_days": 0
     },
-    "https://sparkcode.top": {
+    "https://api.laozhang.ai": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 257,
+      "avg_latency_ms": 227,
       "streak_days": 0
     },
-    "https://apirouter.ai": {
+    "https://infai.cc": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 231,
+      "avg_latency_ms": 244,
       "streak_days": 0
     },
-    "https://api.nekoapi.com": {
+    "https://apipro.maynor1024.live": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 213,
-      "streak_days": 0
-    },
-    "https://zerocode.sbs": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 263,
-      "streak_days": 0
-    },
-    "https://api.gemai.cc": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 273,
-      "streak_days": 0
-    },
-    "https://chatapi.onechats.top": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 202,
+      "avg_latency_ms": 393,
       "streak_days": 0
     },
     "https://new.yunai.link": {
@@ -407,15 +383,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 172,
+      "avg_latency_ms": 168,
       "streak_days": 0
     },
-    "https://api.aabao.top": {
-      "samples": 15,
+    "https://chatapi.onechats.top": {
+      "samples": 26,
       "window_days": 30,
-      "uptime_pct": 50.0,
-      "api_uptime_pct": 50.0,
-      "avg_latency_ms": 247,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 201,
       "streak_days": 0
     },
     "https://www.openai-labs.com": {
@@ -426,76 +402,12 @@
       "avg_latency_ms": 246,
       "streak_days": 0
     },
-    "https://infai.cc": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 252,
-      "streak_days": 0
-    },
-    "https://api.kissapi.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 248,
-      "streak_days": 0
-    },
-    "https://kfcv50.link": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 259,
-      "streak_days": 0
-    },
-    "https://cnapi.kksj.org": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 384,
-      "streak_days": 0
-    },
-    "https://api.ekan8.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 80.0,
-      "avg_latency_ms": 354,
-      "streak_days": 0
-    },
-    "https://api.gptsapi.net": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 273,
-      "streak_days": 0
-    },
-    "https://gptgod.cloud": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 320,
-      "streak_days": 0
-    },
-    "https://api.ikuncode.cc": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 389,
-      "streak_days": 0
-    },
     "https://onetoken.one": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 278,
+      "avg_latency_ms": 272,
       "streak_days": 0
     },
     "https://api.holdai.top": {
@@ -503,15 +415,79 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 240,
+      "avg_latency_ms": 234,
       "streak_days": 0
     },
-    "https://api.laozhang.ai": {
+    "https://kfcv50.link": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 237,
+      "avg_latency_ms": 255,
+      "streak_days": 0
+    },
+    "https://api.kissapi.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 245,
+      "streak_days": 0
+    },
+    "https://api.nekoapi.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 214,
+      "streak_days": 0
+    },
+    "https://api.gemai.cc": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 280,
+      "streak_days": 0
+    },
+    "https://api.gptsapi.net": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 268,
+      "streak_days": 0
+    },
+    "https://api.aabao.top": {
+      "samples": 14,
+      "window_days": 30,
+      "uptime_pct": 46.7,
+      "api_uptime_pct": 46.7,
+      "avg_latency_ms": 249,
+      "streak_days": 0
+    },
+    "https://api.ekan8.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 76.7,
+      "avg_latency_ms": 350,
+      "streak_days": 0
+    },
+    "https://gptgod.cloud": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 333,
+      "streak_days": 0
+    },
+    "https://apirouter.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 238,
       "streak_days": 0
     },
     "https://api1.zhtec.xyz": {
@@ -519,7 +495,23 @@
       "window_days": 30,
       "uptime_pct": 76.7,
       "api_uptime_pct": 76.7,
-      "avg_latency_ms": 1083,
+      "avg_latency_ms": 1127,
+      "streak_days": 0
+    },
+    "https://zerocode.sbs": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 261,
+      "streak_days": 0
+    },
+    "https://sparkcode.top": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 270,
       "streak_days": 0
     },
     "https://open.xiaojingai.com": {
@@ -527,15 +519,31 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 708,
+      "avg_latency_ms": 705,
       "streak_days": 0
     },
-    "https://www.duckcoding.ai": {
+    "https://cnapi.kksj.org": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 862,
+      "avg_latency_ms": 385,
+      "streak_days": 0
+    },
+    "https://xeduapi.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 565,
+      "streak_days": 0
+    },
+    "https://api.ikuncode.cc": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 384,
       "streak_days": 0
     },
     "https://xcode.best": {
@@ -543,15 +551,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 672,
-      "streak_days": 0
-    },
-    "https://apipro.maynor1024.live": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 405,
+      "avg_latency_ms": 678,
       "streak_days": 0
     },
     "https://co.yes.vg": {
@@ -562,12 +562,12 @@
       "avg_latency_ms": 756,
       "streak_days": 0
     },
-    "https://xeduapi.com": {
+    "https://unifiedapi.cloud": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 567,
+      "avg_latency_ms": 758,
       "streak_days": 0
     },
     "https://api.mixrai.com": {
@@ -575,23 +575,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 649,
-      "streak_days": 0
-    },
-    "https://unifiedapi.cloud": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 752,
-      "streak_days": 0
-    },
-    "https://api.ai-gaochao.cn": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 1726,
+      "avg_latency_ms": 645,
       "streak_days": 0
     },
     "https://api.nio.gs": {
@@ -599,31 +583,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 763,
-      "streak_days": 0
-    },
-    "https://new.050602.xyz": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 1312,
-      "streak_days": 0
-    },
-    "https://api.chatanywhere.tech": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 4040,
-      "streak_days": 0
-    },
-    "https://api.moonshot.cn": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 1498,
+      "avg_latency_ms": 725,
       "streak_days": 0
     },
     "https://anyrouter.top": {
@@ -631,7 +591,47 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 1471,
+      "avg_latency_ms": 1438,
+      "streak_days": 0
+    },
+    "https://api.ai-gaochao.cn": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 1710,
+      "streak_days": 0
+    },
+    "https://new.050602.xyz": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 1311,
+      "streak_days": 0
+    },
+    "https://api.moonshot.cn": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 1476,
+      "streak_days": 0
+    },
+    "https://www.duckcoding.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 863,
+      "streak_days": 0
+    },
+    "https://api.chatanywhere.tech": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 4046,
       "streak_days": 0
     },
     "https://go.sbgpt.site": {
@@ -639,7 +639,7 @@
       "window_days": 30,
       "uptime_pct": 76.7,
       "api_uptime_pct": 76.7,
-      "avg_latency_ms": 172,
+      "avg_latency_ms": 170,
       "streak_days": 0
     },
     "https://new.xjai.cc": {
@@ -647,15 +647,7 @@
       "window_days": 30,
       "uptime_pct": 76.7,
       "api_uptime_pct": 76.7,
-      "avg_latency_ms": 186,
-      "streak_days": 0
-    },
-    "https://api.dzzi.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 155,
+      "avg_latency_ms": 185,
       "streak_days": 0
     },
     "https://api.deerapi.com": {
@@ -663,15 +655,31 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 356,
+      "avg_latency_ms": 349,
+      "streak_days": 0
+    },
+    "https://api.dzzi.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 150,
       "streak_days": 0
     },
     "https://chatfire.cn": {
-      "samples": 13,
+      "samples": 12,
       "window_days": 30,
-      "uptime_pct": 43.3,
-      "api_uptime_pct": 43.3,
-      "avg_latency_ms": 1385,
+      "uptime_pct": 40.0,
+      "api_uptime_pct": 40.0,
+      "avg_latency_ms": 1409,
+      "streak_days": 0
+    },
+    "https://dawclaudecode.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 1753,
       "streak_days": 0
     },
     "https://api.chatanywhere.org": {
@@ -679,7 +687,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 3100,
+      "avg_latency_ms": 3104,
       "streak_days": 0
     },
     "https://api.oaipro.com": {
@@ -687,15 +695,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 270,
-      "streak_days": 0
-    },
-    "https://api.ai-yyds.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 86.7,
-      "avg_latency_ms": 310,
+      "avg_latency_ms": 268,
       "streak_days": 0
     },
     "https://ai-yyds.com": {
@@ -703,15 +703,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 270,
+      "avg_latency_ms": 259,
       "streak_days": 0
     },
-    "https://linkapi.ai": {
-      "samples": 14,
+    "https://api.ai-yyds.com": {
+      "samples": 26,
       "window_days": 30,
-      "uptime_pct": 46.7,
-      "api_uptime_pct": 46.7,
-      "avg_latency_ms": 204,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 86.7,
+      "avg_latency_ms": 302,
       "streak_days": 0
     },
     "https://www.bytecatcode.org": {
@@ -719,15 +719,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 86.7,
-      "avg_latency_ms": 1141,
-      "streak_days": 0
-    },
-    "https://poloapi.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 238,
+      "avg_latency_ms": 1128,
       "streak_days": 0
     },
     "https://www.closeai-asia.com": {
@@ -735,15 +727,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 133,
-      "streak_days": 0
-    },
-    "https://llmgateway.io": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 235,
+      "avg_latency_ms": 132,
       "streak_days": 0
     },
     "https://docs.apiyi.com": {
@@ -751,7 +735,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 171,
+      "avg_latency_ms": 170,
       "streak_days": 0
     },
     "https://megallm.io": {
@@ -759,23 +743,23 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 349,
+      "avg_latency_ms": 351,
       "streak_days": 0
     },
-    "https://aigocode.com": {
+    "https://gpt.ge": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 310,
+      "avg_latency_ms": 417,
       "streak_days": 0
     },
-    "https://quickrouter.ai": {
+    "https://llmgateway.io": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 366,
+      "avg_latency_ms": 237,
       "streak_days": 0
     },
     "https://litellm.ai": {
@@ -783,23 +767,23 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 361,
+      "avg_latency_ms": 362,
       "streak_days": 0
     },
-    "https://ominigate.com": {
+    "https://poloapi.com": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 756,
+      "avg_latency_ms": 252,
       "streak_days": 0
     },
-    "https://github.com/QuantumNous/new-api": {
+    "https://quickrouter.ai": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 755,
+      "avg_latency_ms": 375,
       "streak_days": 0
     },
     "https://github.com/berriai/litellm": {
@@ -810,20 +794,12 @@
       "avg_latency_ms": 731,
       "streak_days": 0
     },
-    "https://github.com/Calcium-Ion/new-api": {
+    "https://github.com/songquanpeng/one-api": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 874,
-      "streak_days": 0
-    },
-    "https://gpt.ge": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 430,
+      "avg_latency_ms": 750,
       "streak_days": 0
     },
     "https://github.com/helicone/helicone": {
@@ -834,7 +810,7 @@
       "avg_latency_ms": 778,
       "streak_days": 0
     },
-    "https://github.com/songquanpeng/one-api": {
+    "https://github.com/QuantumNous/new-api": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
@@ -842,12 +818,28 @@
       "avg_latency_ms": 755,
       "streak_days": 0
     },
+    "https://github.com/Calcium-Ion/new-api": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 874,
+      "streak_days": 0
+    },
     "https://derouter.ai": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 1187,
+      "avg_latency_ms": 1182,
+      "streak_days": 0
+    },
+    "https://aigocode.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 314,
       "streak_days": 0
     },
     "https://302.ai": {
@@ -855,7 +847,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 1365,
+      "avg_latency_ms": 1342,
+      "streak_days": 0
+    },
+    "https://ominigate.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 758,
       "streak_days": 0
     },
     "https://jiekou.ai": {
@@ -863,7 +863,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 1637,
+      "avg_latency_ms": 1626,
       "streak_days": 0
     },
     "https://poixe.com": {
@@ -879,7 +879,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 180,
+      "avg_latency_ms": 176,
       "streak_days": 0
     },
     "https://cubence.com": {
@@ -887,7 +887,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 332,
+      "avg_latency_ms": 328,
       "streak_days": 0
     },
     "https://github.com/labring/FastGPT": {
@@ -898,36 +898,20 @@
       "avg_latency_ms": 809,
       "streak_days": 0
     },
-    "https://ofox.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 870,
-      "streak_days": 0
-    },
     "https://github.com/Portkey-Ai/gateway": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 888,
+      "avg_latency_ms": 887,
       "streak_days": 0
     },
-    "https://holysheep.ai": {
+    "https://ofox.ai": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 908,
-      "streak_days": 0
-    },
-    "https://uiuiapi.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 1167,
+      "avg_latency_ms": 868,
       "streak_days": 0
     },
     "https://www.apicore.ai": {
@@ -935,7 +919,23 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 1091,
+      "avg_latency_ms": 1077,
+      "streak_days": 0
+    },
+    "https://holysheep.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 899,
+      "streak_days": 0
+    },
+    "https://uiuiapi.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 1162,
       "streak_days": 0
     },
     "https://apiyi.com": {
@@ -943,7 +943,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 326,
+      "avg_latency_ms": 321,
       "streak_days": 0
     },
     "https://aigc2d.com": {
@@ -954,12 +954,20 @@
       "avg_latency_ms": 122,
       "streak_days": 0
     },
+    "https://apizhongzhuan.com": {
+      "samples": 25,
+      "window_days": 30,
+      "uptime_pct": 83.3,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 2136,
+      "streak_days": 0
+    },
     "https://helicone.ai": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 346,
+      "avg_latency_ms": 349,
       "streak_days": 0
     },
     "https://www.aicodemirror.com": {
@@ -967,31 +975,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 619,
-      "streak_days": 0
-    },
-    "https://apizhongzhuan.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 2196,
-      "streak_days": 0
-    },
-    "https://chatbox.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 518,
-      "streak_days": 0
-    },
-    "https://azapi.com.cn": {
-      "samples": 19,
-      "window_days": 30,
-      "uptime_pct": 63.3,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 491,
+      "avg_latency_ms": 610,
       "streak_days": 0
     },
     "https://www.aimlapi.com": {
@@ -999,7 +983,23 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 671,
+      "avg_latency_ms": 659,
+      "streak_days": 0
+    },
+    "https://chatbox.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 531,
+      "streak_days": 0
+    },
+    "https://azapi.com.cn": {
+      "samples": 18,
+      "window_days": 30,
+      "uptime_pct": 60.0,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 488,
       "streak_days": 0
     },
     "https://github.com/langfuse/langfuse": {
@@ -1007,31 +1007,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 752,
-      "streak_days": 0
-    },
-    "https://www.cerebras.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 394,
-      "streak_days": 0
-    },
-    "https://www.replicate.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 524,
-      "streak_days": 0
-    },
-    "https://github.com/VoltAgent/voltagent": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 723,
+      "avg_latency_ms": 758,
       "streak_days": 0
     },
     "https://cortex.so": {
@@ -1039,7 +1015,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 432,
+      "avg_latency_ms": 438,
       "streak_days": 0
     },
     "https://github.com/1Panel-dev/MaxKB": {
@@ -1047,7 +1023,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 714,
+      "avg_latency_ms": 712,
+      "streak_days": 0
+    },
+    "https://github.com/VoltAgent/voltagent": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 724,
       "streak_days": 0
     },
     "https://github.com/langgenius/dify": {
@@ -1055,15 +1039,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 732,
+      "avg_latency_ms": 727,
       "streak_days": 0
     },
-    "https://together.ai": {
+    "https://www.replicate.com": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 342,
+      "avg_latency_ms": 528,
       "streak_days": 0
     },
     "https://ccfly.codes": {
@@ -1071,7 +1055,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 291,
+      "avg_latency_ms": 287,
+      "streak_days": 0
+    },
+    "https://together.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 356,
       "streak_days": 0
     },
     "https://aigc369.com": {
@@ -1079,7 +1071,7 @@
       "window_days": 30,
       "uptime_pct": 83.3,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 4303,
+      "avg_latency_ms": 4727,
       "streak_days": 0
     },
     "https://fireworks.ai": {
@@ -1087,7 +1079,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 377,
+      "avg_latency_ms": 382,
       "streak_days": 0
     },
     "https://opencat.app": {
@@ -1095,7 +1087,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 300,
+      "avg_latency_ms": 298,
+      "streak_days": 0
+    },
+    "https://www.cerebras.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 388,
       "streak_days": 0
     },
     "https://lorka.ai": {
@@ -1103,7 +1103,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 984,
+      "avg_latency_ms": 989,
+      "streak_days": 0
+    },
+    "https://siliconflow.cn": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 3111,
       "streak_days": 0
     },
     "https://dify.ai": {
@@ -1111,7 +1119,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 145,
+      "avg_latency_ms": 146,
       "streak_days": 0
     },
     "https://deepinfra.com": {
@@ -1119,7 +1127,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 147,
+      "avg_latency_ms": 146,
       "streak_days": 0
     },
     "https://deepbricks.ai": {
@@ -1127,7 +1135,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 243,
+      "avg_latency_ms": 238,
       "streak_days": 0
     },
     "https://ai.cloudflare.com/gateway": {
@@ -1135,7 +1143,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 580,
+      "avg_latency_ms": 573,
       "streak_days": 0
     },
     "https://runpod.io": {
@@ -1143,7 +1151,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 369,
+      "avg_latency_ms": 366,
       "streak_days": 0
     },
     "https://sambanova.ai": {
@@ -1151,31 +1159,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 133,
-      "streak_days": 0
-    },
-    "https://www.anyscale.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 355,
-      "streak_days": 0
-    },
-    "https://modal.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 268,
-      "streak_days": 0
-    },
-    "https://www.siliconflow.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 247,
+      "avg_latency_ms": 130,
       "streak_days": 0
     },
     "https://langdb.ai": {
@@ -1183,7 +1167,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 244,
+      "avg_latency_ms": 240,
+      "streak_days": 0
+    },
+    "https://www.siliconflow.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 243,
       "streak_days": 0
     },
     "https://hyperbolic.xyz": {
@@ -1191,7 +1183,23 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 317,
+      "avg_latency_ms": 312,
+      "streak_days": 0
+    },
+    "https://modal.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 280,
+      "streak_days": 0
+    },
+    "https://www.anyscale.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 373,
       "streak_days": 0
     },
     "https://codesome.ai": {
@@ -1199,7 +1207,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 876,
+      "avg_latency_ms": 875,
       "streak_days": 0
     },
     "https://88code.ai": {
@@ -1207,15 +1215,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 1125,
-      "streak_days": 0
-    },
-    "https://chatgptid.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 160,
+      "avg_latency_ms": 1120,
       "streak_days": 0
     },
     "https://portkey.ai": {
@@ -1226,12 +1226,28 @@
       "avg_latency_ms": 152,
       "streak_days": 0
     },
-    "https://www.langchain.com": {
+    "https://reka.ai": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 138,
+      "avg_latency_ms": 201,
+      "streak_days": 0
+    },
+    "https://openpipe.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 180,
+      "streak_days": 0
+    },
+    "https://chatgptid.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 161,
       "streak_days": 0
     },
     "https://token-ai.com": {
@@ -1239,23 +1255,31 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 147,
+      "avg_latency_ms": 149,
       "streak_days": 0
     },
-    "https://nextweb.dev": {
-      "samples": 20,
-      "window_days": 30,
-      "uptime_pct": 66.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 161,
-      "streak_days": 0
-    },
-    "https://www.openai-sb.com": {
+    "https://lambda.ai": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 296,
+      "avg_latency_ms": 182,
+      "streak_days": 0
+    },
+    "https://www.langchain.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 139,
+      "streak_days": 0
+    },
+    "https://api.claude-code.top": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 189,
       "streak_days": 0
     },
     "https://www.datarobot.com": {
@@ -1266,28 +1290,12 @@
       "avg_latency_ms": 191,
       "streak_days": 0
     },
-    "https://reka.ai": {
-      "samples": 26,
+    "https://nextweb.dev": {
+      "samples": 19,
       "window_days": 30,
-      "uptime_pct": 86.7,
+      "uptime_pct": 63.3,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 202,
-      "streak_days": 0
-    },
-    "https://turnaround.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 188,
-      "streak_days": 0
-    },
-    "https://openpipe.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 183,
+      "avg_latency_ms": 164,
       "streak_days": 0
     },
     "https://groq.com": {
@@ -1303,15 +1311,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 215,
-      "streak_days": 0
-    },
-    "https://lambda.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 186,
+      "avg_latency_ms": 212,
       "streak_days": 0
     },
     "https://gptgod.online": {
@@ -1319,15 +1319,23 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 288,
+      "avg_latency_ms": 284,
       "streak_days": 0
     },
-    "https://lepton.ai": {
+    "https://turnaround.ai": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 379,
+      "avg_latency_ms": 192,
+      "streak_days": 0
+    },
+    "https://www.openai-sb.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 301,
       "streak_days": 0
     },
     "https://open.bigmodel.cn": {
@@ -1335,7 +1343,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 612,
+      "avg_latency_ms": 617,
       "streak_days": 0
     },
     "https://kodbase.com": {
@@ -1343,23 +1351,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 787,
-      "streak_days": 0
-    },
-    "https://api.tomchat.fun": {
-      "samples": 17,
-      "window_days": 30,
-      "uptime_pct": 56.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 970,
-      "streak_days": 0
-    },
-    "https://portal.qiniu.com/ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 744,
+      "avg_latency_ms": 838,
       "streak_days": 0
     },
     "https://ssvip.xyz": {
@@ -1367,7 +1359,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 864,
+      "avg_latency_ms": 860,
       "streak_days": 0
     },
     "https://api.aihao123.cn": {
@@ -1375,7 +1367,15 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 957,
+      "avg_latency_ms": 951,
+      "streak_days": 0
+    },
+    "https://portal.qiniu.com/ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 758,
       "streak_days": 0
     },
     "https://foxaigc.com": {
@@ -1383,7 +1383,31 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 941,
+      "avg_latency_ms": 935,
+      "streak_days": 0
+    },
+    "https://api.tomchat.fun": {
+      "samples": 16,
+      "window_days": 30,
+      "uptime_pct": 53.3,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 996,
+      "streak_days": 0
+    },
+    "https://apid.aaife.cn": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 11932,
+      "streak_days": 0
+    },
+    "https://lepton.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 371,
       "streak_days": 0
     },
     "https://yikeapi.com": {
@@ -1391,15 +1415,7 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 1359,
-      "streak_days": 0
-    },
-    "https://siliconflow.cn": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 3136,
+      "avg_latency_ms": 1333,
       "streak_days": 0
     },
     "https://api.gptoai.cc": {
@@ -1407,7 +1423,7 @@
       "window_days": 30,
       "uptime_pct": 20.0,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 207,
+      "avg_latency_ms": 193,
       "streak_days": 0
     },
     "https://novita.ai": {
@@ -1415,7 +1431,55 @@
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 561,
+      "avg_latency_ms": 563,
+      "streak_days": 0
+    },
+    "https://nextweb.fun": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 307,
+      "streak_days": 0
+    },
+    "https://octo.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 481,
+      "streak_days": 0
+    },
+    "https://octoml.ai": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 504,
+      "streak_days": 0
+    },
+    "https://www.sssaicode.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 212,
+      "streak_days": 0
+    },
+    "https://oaipro.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 301,
+      "streak_days": 0
+    },
+    "https://api2d.com": {
+      "samples": 26,
+      "window_days": 30,
+      "uptime_pct": 86.7,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 232,
       "streak_days": 0
     },
     "https://dofa.world": {
@@ -1426,148 +1490,84 @@
       "avg_latency_ms": 201,
       "streak_days": 0
     },
-    "https://api.claude-code.top": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 190,
-      "streak_days": 0
-    },
-    "https://octo.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 472,
-      "streak_days": 0
-    },
-    "https://octoml.ai": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 497,
-      "streak_days": 0
-    },
-    "https://nextweb.fun": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 313,
-      "streak_days": 0
-    },
-    "https://apid.aaife.cn": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 11584,
-      "streak_days": 0
-    },
-    "https://www.sssaicode.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 216,
-      "streak_days": 0
-    },
-    "https://oaipro.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 305,
-      "streak_days": 0
-    },
-    "https://api2d.com": {
-      "samples": 26,
-      "window_days": 30,
-      "uptime_pct": 86.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 227,
-      "streak_days": 0
-    },
     "https://aigateway.vercel.app": {
       "samples": 26,
       "window_days": 30,
       "uptime_pct": 86.7,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 2147,
+      "avg_latency_ms": 2211,
       "streak_days": 0
     },
-    "https://dawclaudecode.com": {
-      "samples": 25,
-      "window_days": 30,
-      "uptime_pct": 83.3,
-      "api_uptime_pct": 83.3,
-      "avg_latency_ms": 1711,
-      "streak_days": 0
-    },
-    "https://api.pumpkinaigc.online": {
-      "samples": 21,
-      "window_days": 30,
-      "uptime_pct": 70.0,
-      "api_uptime_pct": 70.0,
-      "avg_latency_ms": 629,
-      "streak_days": 0
-    },
-    "https://code.newcli.com": {
-      "samples": 19,
-      "window_days": 30,
-      "uptime_pct": 63.3,
-      "api_uptime_pct": 63.3,
-      "avg_latency_ms": 275,
-      "streak_days": 0
-    },
-    "https://mixrai.com": {
-      "samples": 17,
-      "window_days": 30,
-      "uptime_pct": 56.7,
-      "api_uptime_pct": 0.0,
-      "avg_latency_ms": 770,
-      "streak_days": 0
-    },
-    "https://www.mnapi.com": {
+    "https://linkapi.ai": {
       "samples": 14,
       "window_days": 30,
       "uptime_pct": 46.7,
       "api_uptime_pct": 46.7,
-      "avg_latency_ms": 301,
+      "avg_latency_ms": 195,
+      "streak_days": 0
+    },
+    "https://api.pumpkinaigc.online": {
+      "samples": 22,
+      "window_days": 30,
+      "uptime_pct": 73.3,
+      "api_uptime_pct": 73.3,
+      "avg_latency_ms": 627,
+      "streak_days": 0
+    },
+    "https://code.newcli.com": {
+      "samples": 20,
+      "window_days": 30,
+      "uptime_pct": 66.7,
+      "api_uptime_pct": 66.7,
+      "avg_latency_ms": 284,
+      "streak_days": 0
+    },
+    "https://mixrai.com": {
+      "samples": 18,
+      "window_days": 30,
+      "uptime_pct": 60.0,
+      "api_uptime_pct": 0.0,
+      "avg_latency_ms": 768,
+      "streak_days": 0
+    },
+    "https://www.mnapi.com": {
+      "samples": 15,
+      "window_days": 30,
+      "uptime_pct": 50.0,
+      "api_uptime_pct": 50.0,
+      "avg_latency_ms": 289,
       "streak_days": 0
     },
     "https://aiclaude.site": {
-      "samples": 14,
+      "samples": 15,
       "window_days": 30,
-      "uptime_pct": 46.7,
+      "uptime_pct": 50.0,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 364,
+      "avg_latency_ms": 369,
       "streak_days": 0
     },
     "https://deerapi.com": {
-      "samples": 11,
+      "samples": 12,
       "window_days": 30,
-      "uptime_pct": 36.7,
-      "api_uptime_pct": 36.7,
-      "avg_latency_ms": 917,
+      "uptime_pct": 40.0,
+      "api_uptime_pct": 40.0,
+      "avg_latency_ms": 888,
       "streak_days": 0
     },
     "https://switch-x.com": {
-      "samples": 5,
+      "samples": 6,
       "window_days": 30,
-      "uptime_pct": 16.7,
+      "uptime_pct": 20.0,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 193,
+      "avg_latency_ms": 185,
       "streak_days": 0
     },
     "https://topjl.cn": {
-      "samples": 2,
+      "samples": 3,
       "window_days": 30,
-      "uptime_pct": 6.7,
+      "uptime_pct": 10.0,
       "api_uptime_pct": 0.0,
-      "avg_latency_ms": 941,
+      "avg_latency_ms": 746,
       "streak_days": 0
     }
   }
